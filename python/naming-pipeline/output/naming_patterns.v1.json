@@ -1,21 +1,21 @@
 {
  "schema": "naming-patterns/v1",
- "version": "2026.11.23-043",
- "generated_at": "2026-11-22T20:13:43Z",
- "run_id": "run_20261123_040001",
+ "version": "2026.11.30-045",
+ "generated_at": "2026-11-29T20:05:15Z",
+ "run_id": "run_20261130_040001",
  "corpus": {
-  "total_records": 8046,
-  "stats_records": 2070,
-  "baseline_records": 5976,
+  "total_records": 8100,
+  "stats_records": 2115,
+  "baseline_records": 5985,
   "by_kind": {
-   "baseline": 0.6811,
-   "product_app": 0.1447,
-   "famous_brand": 0.1163,
-   "new_enterprise": 0.0435,
-   "brand_tradename": 0.0144
+   "baseline": 0.6777,
+   "product_app": 0.1493,
+   "famous_brand": 0.1156,
+   "new_enterprise": 0.0432,
+   "brand_tradename": 0.0143
   },
   "by_source_counts": {
-   "itunes_apps": 1164,
+   "itunes_apps": 1209,
    "wiki_zh_brand": 489,
    "eastmoney_ipo": 272,
    "curated_seed": 145
@@ -23,3353 +23,3353 @@
   "with_domain": 396,
   "with_industry": 412,
   "by_stats_domain": {
-   "company": 0.7427,
-   "brand": 0.2573
+   "company": 0.7389,
+   "brand": 0.2611
   },
   "brand_domain_by_source": {
-   "itunes_apps": 1164,
+   "itunes_apps": 1209,
    "wiki_zh_brand": 489,
    "eastmoney_ipo": 272,
    "curated_seed": 145
   }
  },
  "length_dist": {
-  "4": 0.3512,
-  "2": 0.3507,
-  "3": 0.2981
+  "4": 0.3546,
+  "2": 0.347,
+  "3": 0.2983
  },
  "baseline_length_dist": {
-  "4": 0.6449,
-  "2": 0.1913,
-  "3": 0.133,
-  "5+": 0.0308
+  "4": 0.6448,
+  "2": 0.1916,
+  "3": 0.1328,
+  "5+": 0.0307
  },
  "char_scores": {
   "小": {
-   "count": 68,
-   "freq": 0.01095,
+   "count": 71,
+   "freq": 0.01116,
    "weight": 1.0,
-   "pos_first": 45,
+   "pos_first": 47,
    "pos_last": 1
   },
   "天": {
    "count": 49,
-   "freq": 0.00789,
-   "weight": 0.8489,
+   "freq": 0.0077,
+   "weight": 0.8307,
    "pos_first": 28,
    "pos_last": 4
   },
   "大": {
-   "count": 43,
+   "count": 44,
    "freq": 0.00692,
-   "weight": 0.7952,
+   "weight": 0.7872,
    "pos_first": 20,
-   "pos_last": 5
+   "pos_last": 6
   },
   "云": {
-   "count": 39,
-   "freq": 0.00628,
-   "weight": 0.7573,
-   "pos_first": 11,
+   "count": 40,
+   "freq": 0.00629,
+   "weight": 0.7506,
+   "pos_first": 12,
    "pos_last": 21
+  },
+  "通": {
+   "count": 39,
+   "freq": 0.00613,
+   "weight": 0.7411,
+   "pos_first": 5,
+   "pos_last": 22
   },
   "宝": {
    "count": 38,
-   "freq": 0.00612,
-   "weight": 0.7475,
+   "freq": 0.00597,
+   "weight": 0.7316,
    "pos_first": 3,
    "pos_last": 22
   },
   "家": {
-   "count": 35,
-   "freq": 0.00564,
-   "weight": 0.7174,
+   "count": 36,
+   "freq": 0.00566,
+   "weight": 0.7121,
    "pos_first": 2,
-   "pos_last": 25
-  },
-  "通": {
-   "count": 35,
-   "freq": 0.00564,
-   "weight": 0.7174,
-   "pos_first": 4,
-   "pos_last": 19
+   "pos_last": 26
   },
   "美": {
    "count": 34,
-   "freq": 0.00547,
-   "weight": 0.7071,
+   "freq": 0.00535,
+   "weight": 0.692,
    "pos_first": 18,
    "pos_last": 4
   },
   "中": {
-   "count": 30,
-   "freq": 0.00483,
-   "weight": 0.6642,
+   "count": 31,
+   "freq": 0.00487,
+   "weight": 0.6608,
    "pos_first": 26,
    "pos_last": 0
   },
+  "星": {
+   "count": 29,
+   "freq": 0.00456,
+   "weight": 0.6391,
+   "pos_first": 10,
+   "pos_last": 4
+  },
+  "音": {
+   "count": 28,
+   "freq": 0.0044,
+   "weight": 0.628,
+   "pos_first": 6,
+   "pos_last": 6
+  },
   "华": {
    "count": 28,
-   "freq": 0.00451,
-   "weight": 0.6417,
+   "freq": 0.0044,
+   "weight": 0.628,
    "pos_first": 15,
    "pos_last": 5
   },
   "海": {
    "count": 28,
-   "freq": 0.00451,
-   "weight": 0.6417,
+   "freq": 0.0044,
+   "weight": 0.628,
    "pos_first": 22,
    "pos_last": 2
   },
-  "音": {
-   "count": 27,
-   "freq": 0.00435,
-   "weight": 0.6301,
-   "pos_first": 6,
-   "pos_last": 6
-  },
-  "星": {
-   "count": 27,
-   "freq": 0.00435,
-   "weight": 0.6301,
-   "pos_first": 10,
-   "pos_last": 4
-  },
   "安": {
-   "count": 26,
-   "freq": 0.00419,
-   "weight": 0.6183,
+   "count": 27,
+   "freq": 0.00424,
+   "weight": 0.6167,
    "pos_first": 13,
    "pos_last": 5
   },
+  "乐": {
+   "count": 27,
+   "freq": 0.00424,
+   "weight": 0.6167,
+   "pos_first": 9,
+   "pos_last": 9
+  },
   "微": {
    "count": 25,
-   "freq": 0.00403,
-   "weight": 0.6063,
+   "freq": 0.00393,
+   "weight": 0.5934,
    "pos_first": 18,
    "pos_last": 4
   },
   "书": {
    "count": 25,
-   "freq": 0.00403,
-   "weight": 0.6063,
+   "freq": 0.00393,
+   "weight": 0.5934,
    "pos_first": 5,
    "pos_last": 9
   },
-  "乐": {
-   "count": 25,
-   "freq": 0.00403,
-   "weight": 0.6063,
-   "pos_first": 8,
-   "pos_last": 9
-  },
-  "国": {
-   "count": 25,
-   "freq": 0.00403,
-   "weight": 0.6063,
-   "pos_first": 7,
-   "pos_last": 7
-  },
   "金": {
-   "count": 24,
-   "freq": 0.00386,
-   "weight": 0.5941,
+   "count": 25,
+   "freq": 0.00393,
+   "weight": 0.5934,
    "pos_first": 15,
    "pos_last": 4
   },
+  "国": {
+   "count": 25,
+   "freq": 0.00393,
+   "weight": 0.5934,
+   "pos_first": 7,
+   "pos_last": 7
+  },
   "信": {
-   "count": 23,
-   "freq": 0.0037,
-   "weight": 0.5816,
+   "count": 24,
+   "freq": 0.00377,
+   "weight": 0.5814,
    "pos_first": 3,
-   "pos_last": 12
+   "pos_last": 13
+  },
+  "达": {
+   "count": 24,
+   "freq": 0.00377,
+   "weight": 0.5814,
+   "pos_first": 1,
+   "pos_last": 14
   },
   "易": {
    "count": 23,
-   "freq": 0.0037,
-   "weight": 0.5816,
+   "freq": 0.00362,
+   "weight": 0.5692,
    "pos_first": 12,
    "pos_last": 2
   },
+  "智": {
+   "count": 23,
+   "freq": 0.00362,
+   "weight": 0.5692,
+   "pos_first": 15,
+   "pos_last": 0
+  },
   "日": {
    "count": 23,
-   "freq": 0.0037,
-   "weight": 0.5816,
+   "freq": 0.00362,
+   "weight": 0.5692,
    "pos_first": 5,
    "pos_last": 3
   },
   "车": {
    "count": 23,
-   "freq": 0.0037,
-   "weight": 0.5816,
+   "freq": 0.00362,
+   "weight": 0.5692,
    "pos_first": 2,
    "pos_last": 13
   },
-  "达": {
+  "光": {
    "count": 22,
-   "freq": 0.00354,
-   "weight": 0.5688,
-   "pos_first": 1,
-   "pos_last": 14
-  },
-  "智": {
-   "count": 22,
-   "freq": 0.00354,
-   "weight": 0.5688,
-   "pos_first": 15,
-   "pos_last": 0
+   "freq": 0.00346,
+   "weight": 0.5566,
+   "pos_first": 5,
+   "pos_last": 7
   },
   "生": {
    "count": 22,
-   "freq": 0.00354,
-   "weight": 0.5688,
+   "freq": 0.00346,
+   "weight": 0.5566,
    "pos_first": 0,
    "pos_last": 8
   },
   "三": {
    "count": 21,
-   "freq": 0.00338,
-   "weight": 0.5557,
+   "freq": 0.0033,
+   "weight": 0.5439,
    "pos_first": 19,
    "pos_last": 0
   },
   "业": {
    "count": 21,
-   "freq": 0.00338,
-   "weight": 0.5557,
+   "freq": 0.0033,
+   "weight": 0.5439,
    "pos_first": 0,
    "pos_last": 16
   },
-  "光": {
+  "学": {
    "count": 21,
-   "freq": 0.00338,
-   "weight": 0.5557,
+   "freq": 0.0033,
+   "weight": 0.5439,
+   "pos_first": 5,
+   "pos_last": 8
+  },
+  "一": {
+   "count": 21,
+   "freq": 0.0033,
+   "weight": 0.5439,
+   "pos_first": 13,
+   "pos_last": 1
+  },
+  "人": {
+   "count": 21,
+   "freq": 0.0033,
+   "weight": 0.5439,
    "pos_first": 5,
    "pos_last": 6
   },
+  "医": {
+   "count": 21,
+   "freq": 0.0033,
+   "weight": 0.5439,
+   "pos_first": 5,
+   "pos_last": 1
+  },
   "猫": {
    "count": 20,
-   "freq": 0.00322,
-   "weight": 0.5423,
+   "freq": 0.00314,
+   "weight": 0.5307,
    "pos_first": 3,
    "pos_last": 10
   },
   "新": {
    "count": 20,
-   "freq": 0.00322,
-   "weight": 0.5423,
+   "freq": 0.00314,
+   "weight": 0.5307,
    "pos_first": 17,
    "pos_last": 1
   },
-  "学": {
-   "count": 20,
-   "freq": 0.00322,
-   "weight": 0.5423,
-   "pos_first": 5,
-   "pos_last": 8
-  },
   "德": {
    "count": 20,
-   "freq": 0.00322,
-   "weight": 0.5423,
+   "freq": 0.00314,
+   "weight": 0.5307,
    "pos_first": 9,
    "pos_last": 3
   },
   "康": {
    "count": 20,
-   "freq": 0.00322,
-   "weight": 0.5423,
+   "freq": 0.00314,
+   "weight": 0.5307,
    "pos_first": 4,
    "pos_last": 2
   },
-  "一": {
-   "count": 20,
-   "freq": 0.00322,
-   "weight": 0.5423,
-   "pos_first": 12,
-   "pos_last": 1
-  },
   "香": {
    "count": 20,
-   "freq": 0.00322,
-   "weight": 0.5423,
+   "freq": 0.00314,
+   "weight": 0.5307,
    "pos_first": 2,
    "pos_last": 2
   },
-  "医": {
+  "酒": {
    "count": 20,
-   "freq": 0.00322,
-   "weight": 0.5423,
-   "pos_first": 5,
-   "pos_last": 1
+   "freq": 0.00314,
+   "weight": 0.5307,
+   "pos_first": 0,
+   "pos_last": 10
   },
   "网": {
    "count": 19,
-   "freq": 0.00306,
-   "weight": 0.5286,
+   "freq": 0.00299,
+   "weight": 0.5173,
    "pos_first": 7,
    "pos_last": 9
   },
   "记": {
    "count": 19,
-   "freq": 0.00306,
-   "weight": 0.5286,
+   "freq": 0.00299,
+   "weight": 0.5173,
    "pos_first": 1,
    "pos_last": 13
   },
   "花": {
    "count": 19,
-   "freq": 0.00306,
-   "weight": 0.5286,
+   "freq": 0.00299,
+   "weight": 0.5173,
    "pos_first": 4,
    "pos_last": 9
   },
-  "酒": {
+  "店": {
    "count": 19,
-   "freq": 0.00306,
-   "weight": 0.5286,
-   "pos_first": 0,
-   "pos_last": 10
+   "freq": 0.00299,
+   "weight": 0.5173,
+   "pos_first": 1,
+   "pos_last": 16
+  },
+  "考": {
+   "count": 19,
+   "freq": 0.00299,
+   "weight": 0.5173,
+   "pos_first": 2,
+   "pos_last": 8
   },
   "利": {
    "count": 18,
-   "freq": 0.0029,
-   "weight": 0.5145,
+   "freq": 0.00283,
+   "weight": 0.5035,
    "pos_first": 3,
    "pos_last": 8
   },
   "长": {
    "count": 18,
-   "freq": 0.0029,
-   "weight": 0.5145,
+   "freq": 0.00283,
+   "weight": 0.5035,
    "pos_first": 11,
    "pos_last": 2
   },
-  "人": {
+  "上": {
    "count": 18,
-   "freq": 0.0029,
-   "weight": 0.5145,
+   "freq": 0.00283,
+   "weight": 0.5035,
    "pos_first": 4,
-   "pos_last": 5
+   "pos_last": 4
   },
-  "店": {
+  "王": {
    "count": 18,
-   "freq": 0.0029,
-   "weight": 0.5145,
-   "pos_first": 1,
-   "pos_last": 15
+   "freq": 0.00283,
+   "weight": 0.5035,
+   "pos_first": 9,
+   "pos_last": 4
   },
   "漫": {
    "count": 18,
-   "freq": 0.0029,
-   "weight": 0.5145,
+   "freq": 0.00283,
+   "weight": 0.5035,
    "pos_first": 7,
    "pos_last": 2
   },
+  "百": {
+   "count": 17,
+   "freq": 0.00267,
+   "weight": 0.4893,
+   "pos_first": 12,
+   "pos_last": 1
+  },
   "马": {
    "count": 17,
-   "freq": 0.00274,
-   "weight": 0.5,
+   "freq": 0.00267,
+   "weight": 0.4893,
    "pos_first": 7,
    "pos_last": 2
   },
   "点": {
    "count": 17,
-   "freq": 0.00274,
-   "weight": 0.5,
+   "freq": 0.00267,
+   "weight": 0.4893,
    "pos_first": 4,
    "pos_last": 6
   },
   "好": {
    "count": 17,
-   "freq": 0.00274,
-   "weight": 0.5,
+   "freq": 0.00267,
+   "weight": 0.4893,
    "pos_first": 13,
    "pos_last": 1
   },
   "电": {
    "count": 17,
-   "freq": 0.00274,
-   "weight": 0.5,
+   "freq": 0.00267,
+   "weight": 0.4893,
    "pos_first": 4,
    "pos_last": 2
   },
-  "上": {
+  "城": {
    "count": 17,
-   "freq": 0.00274,
-   "weight": 0.5,
-   "pos_first": 3,
-   "pos_last": 4
+   "freq": 0.00267,
+   "weight": 0.4893,
+   "pos_first": 2,
+   "pos_last": 8
   },
   "堂": {
    "count": 17,
-   "freq": 0.00274,
-   "weight": 0.5,
+   "freq": 0.00267,
+   "weight": 0.4893,
    "pos_first": 0,
    "pos_last": 17
   },
-  "王": {
-   "count": 17,
-   "freq": 0.00274,
-   "weight": 0.5,
-   "pos_first": 9,
-   "pos_last": 4
-  },
   "楼": {
    "count": 17,
-   "freq": 0.00274,
-   "weight": 0.5,
+   "freq": 0.00267,
+   "weight": 0.4893,
    "pos_first": 1,
    "pos_last": 16
   },
   "精": {
    "count": 17,
-   "freq": 0.00274,
-   "weight": 0.5,
+   "freq": 0.00267,
+   "weight": 0.4893,
    "pos_first": 4,
    "pos_last": 2
   },
-  "考": {
-   "count": 17,
-   "freq": 0.00274,
-   "weight": 0.5,
-   "pos_first": 2,
-   "pos_last": 7
-  },
-  "百": {
-   "count": 16,
-   "freq": 0.00258,
-   "weight": 0.4851,
-   "pos_first": 11,
-   "pos_last": 1
-  },
   "米": {
    "count": 16,
-   "freq": 0.00258,
-   "weight": 0.4851,
+   "freq": 0.00252,
+   "weight": 0.4747,
    "pos_first": 7,
    "pos_last": 5
   },
   "来": {
    "count": 16,
-   "freq": 0.00258,
-   "weight": 0.4851,
+   "freq": 0.00252,
+   "weight": 0.4747,
    "pos_first": 5,
    "pos_last": 7
   },
   "奇": {
    "count": 16,
-   "freq": 0.00258,
-   "weight": 0.4851,
+   "freq": 0.00252,
+   "weight": 0.4747,
    "pos_first": 6,
    "pos_last": 5
   },
-  "城": {
-   "count": 16,
-   "freq": 0.00258,
-   "weight": 0.4851,
-   "pos_first": 2,
-   "pos_last": 7
-  },
   "之": {
    "count": 16,
-   "freq": 0.00258,
-   "weight": 0.4851,
+   "freq": 0.00252,
+   "weight": 0.4747,
    "pos_first": 2,
    "pos_last": 0
   },
   "泰": {
    "count": 16,
-   "freq": 0.00258,
-   "weight": 0.4851,
+   "freq": 0.00252,
+   "weight": 0.4747,
    "pos_first": 5,
    "pos_last": 6
   },
+  "工": {
+   "count": 16,
+   "freq": 0.00252,
+   "weight": 0.4747,
+   "pos_first": 3,
+   "pos_last": 4
+  },
   "南": {
    "count": 16,
-   "freq": 0.00258,
-   "weight": 0.4851,
+   "freq": 0.00252,
+   "weight": 0.4747,
    "pos_first": 10,
    "pos_last": 3
   },
+  "行": {
+   "count": 16,
+   "freq": 0.00252,
+   "weight": 0.4747,
+   "pos_first": 0,
+   "pos_last": 11
+  },
   "东": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
+   "freq": 0.00236,
+   "weight": 0.4596,
    "pos_first": 9,
    "pos_last": 2
   },
   "多": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
+   "freq": 0.00236,
+   "weight": 0.4596,
    "pos_first": 6,
    "pos_last": 3
   },
   "爱": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
+   "freq": 0.00236,
+   "weight": 0.4596,
    "pos_first": 12,
    "pos_last": 0
   },
+  "豆": {
+   "count": 15,
+   "freq": 0.00236,
+   "weight": 0.4596,
+   "pos_first": 5,
+   "pos_last": 4
+  },
   "快": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
+   "freq": 0.00236,
+   "weight": 0.4596,
    "pos_first": 10,
    "pos_last": 0
   },
+  "飞": {
+   "count": 15,
+   "freq": 0.00236,
+   "weight": 0.4596,
+   "pos_first": 10,
+   "pos_last": 3
+  },
   "同": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
+   "freq": 0.00236,
+   "weight": 0.4596,
    "pos_first": 9,
    "pos_last": 0
   },
   "力": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
+   "freq": 0.00236,
+   "weight": 0.4596,
    "pos_first": 1,
    "pos_last": 7
   },
   "子": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
+   "freq": 0.00236,
+   "weight": 0.4596,
    "pos_first": 1,
    "pos_last": 5
   },
-  "工": {
+  "心": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
-   "pos_first": 3,
-   "pos_last": 4
+   "freq": 0.00236,
+   "weight": 0.4596,
+   "pos_first": 4,
+   "pos_last": 5
   },
   "语": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
+   "freq": 0.00236,
+   "weight": 0.4596,
    "pos_first": 1,
    "pos_last": 10
   },
   "剧": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
+   "freq": 0.00236,
+   "weight": 0.4596,
    "pos_first": 1,
    "pos_last": 8
   },
   "动": {
    "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
+   "freq": 0.00236,
+   "weight": 0.4596,
    "pos_first": 1,
    "pos_last": 2
   },
-  "行": {
-   "count": 15,
-   "freq": 0.00242,
-   "weight": 0.4697,
-   "pos_first": 0,
-   "pos_last": 10
-  },
-  "豆": {
-   "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
-   "pos_first": 5,
-   "pos_last": 3
-  },
-  "飞": {
-   "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
-   "pos_first": 9,
-   "pos_last": 3
-  },
   "科": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 7,
    "pos_last": 2
   },
   "图": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 1,
    "pos_last": 8
   },
   "理": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 4,
    "pos_last": 8
   },
+  "有": {
+   "count": 14,
+   "freq": 0.0022,
+   "weight": 0.4441,
+   "pos_first": 7,
+   "pos_last": 0
+  },
   "茶": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 2,
    "pos_last": 7
   },
   "春": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 3,
    "pos_last": 9
   },
   "福": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 7,
    "pos_last": 6
   },
   "龙": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 5,
    "pos_last": 4
   },
   "火": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 5,
    "pos_last": 0
   },
   "园": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 0,
    "pos_last": 12
   },
-  "心": {
-   "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
-   "pos_first": 4,
-   "pos_last": 5
-  },
   "影": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 2,
    "pos_last": 4
   },
   "全": {
    "count": 14,
-   "freq": 0.00225,
-   "weight": 0.4537,
+   "freq": 0.0022,
+   "weight": 0.4441,
    "pos_first": 11,
    "pos_last": 3
   },
+  "鱼": {
+   "count": 13,
+   "freq": 0.00204,
+   "weight": 0.4279,
+   "pos_first": 2,
+   "pos_last": 6
+  },
   "讯": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 2,
    "pos_last": 4
   },
   "球": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 0,
    "pos_last": 8
   },
   "界": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 1,
    "pos_last": 9
   },
+  "拉": {
+   "count": 13,
+   "freq": 0.00204,
+   "weight": 0.4279,
+   "pos_first": 3,
+   "pos_last": 4
+  },
   "兴": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 2,
    "pos_last": 7
   },
   "山": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 2,
    "pos_last": 5
   },
   "联": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
+   "pos_first": 5,
+   "pos_last": 4
+  },
+  "思": {
+   "count": 13,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 5,
    "pos_last": 4
   },
   "世": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 4,
    "pos_last": 1
   },
   "高": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 5,
    "pos_last": 4
   },
   "老": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 10,
    "pos_last": 0
   },
   "特": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 1,
    "pos_last": 9
   },
   "健": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 12,
    "pos_last": 1
   },
+  "时": {
+   "count": 13,
+   "freq": 0.00204,
+   "weight": 0.4279,
+   "pos_first": 3,
+   "pos_last": 2
+  },
   "成": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 6,
    "pos_last": 1
   },
+  "江": {
+   "count": 13,
+   "freq": 0.00204,
+   "weight": 0.4279,
+   "pos_first": 4,
+   "pos_last": 0
+  },
   "白": {
    "count": 13,
-   "freq": 0.00209,
-   "weight": 0.4372,
+   "freq": 0.00204,
+   "weight": 0.4279,
    "pos_first": 3,
    "pos_last": 3
   },
+  "听": {
+   "count": 13,
+   "freq": 0.00204,
+   "weight": 0.4279,
+   "pos_first": 1,
+   "pos_last": 6
+  },
   "得": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 7,
    "pos_last": 2
   },
-  "鱼": {
-   "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
-   "pos_first": 2,
-   "pos_last": 5
-  },
   "博": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 4,
    "pos_last": 3
   },
   "知": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 9,
    "pos_last": 0
   },
   "手": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 2,
    "pos_last": 5
   },
   "牛": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 4,
    "pos_last": 6
   },
   "团": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 1,
    "pos_last": 8
   },
-  "拉": {
-   "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
-   "pos_first": 3,
-   "pos_last": 4
-  },
   "极": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 9,
    "pos_last": 0
   },
   "平": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 5,
    "pos_last": 1
   },
-  "有": {
-   "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
-   "pos_first": 7,
-   "pos_last": 0
-  },
   "北": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 8,
    "pos_last": 0
   },
-  "思": {
+  "西": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
-   "pos_first": 4,
-   "pos_last": 4
+   "freq": 0.00189,
+   "weight": 0.4111,
+   "pos_first": 5,
+   "pos_last": 1
   },
   "客": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 0,
    "pos_last": 7
   },
   "汇": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 3,
    "pos_last": 7
   },
   "瑞": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
+   "pos_first": 5,
+   "pos_last": 2
+  },
+  "维": {
+   "count": 12,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 5,
    "pos_last": 2
   },
   "恒": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 9,
    "pos_last": 0
   },
   "和": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 6,
    "pos_last": 4
   },
   "元": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 6,
    "pos_last": 4
   },
   "能": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 1,
    "pos_last": 2
   },
-  "时": {
+  "空": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
-   "pos_first": 2,
-   "pos_last": 2
+   "freq": 0.00189,
+   "weight": 0.4111,
+   "pos_first": 0,
+   "pos_last": 6
   },
   "州": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 0,
    "pos_last": 3
   },
-  "江": {
-   "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
-   "pos_first": 3,
-   "pos_last": 0
-  },
   "无": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 8,
    "pos_last": 0
   },
   "看": {
    "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
+   "freq": 0.00189,
+   "weight": 0.4111,
    "pos_first": 3,
    "pos_last": 6
   },
-  "听": {
-   "count": 12,
-   "freq": 0.00193,
-   "weight": 0.4201,
-   "pos_first": 1,
-   "pos_last": 5
+  "阿": {
+   "count": 11,
+   "freq": 0.00173,
+   "weight": 0.3936,
+   "pos_first": 7,
+   "pos_last": 0
   },
   "红": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 9,
    "pos_last": 1
   },
   "途": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 5,
    "pos_last": 5
   },
   "线": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 0,
    "pos_last": 10
   },
   "尔": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 0,
    "pos_last": 4
   },
-  "西": {
+  "方": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
-   "pos_first": 5,
-   "pos_last": 1
+   "freq": 0.00173,
+   "weight": 0.3936,
+   "pos_first": 4,
+   "pos_last": 4
   },
   "贝": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 3,
    "pos_last": 3
   },
   "富": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
-   "pos_first": 5,
-   "pos_last": 2
-  },
-  "维": {
-   "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 5,
    "pos_last": 2
   },
   "英": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 3,
    "pos_last": 3
   },
   "公": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 2,
    "pos_last": 2
   },
   "斯": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 0,
    "pos_last": 7
   },
   "广": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 7,
    "pos_last": 0
   },
   "测": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 4,
+   "pos_last": 3
+  },
+  "可": {
+   "count": 11,
+   "freq": 0.00173,
+   "weight": 0.3936,
+   "pos_first": 5,
    "pos_last": 3
   },
   "万": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 9,
    "pos_last": 0
   },
   "黄": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 9,
    "pos_last": 1
   },
-  "空": {
+  "慧": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
-   "pos_first": 0,
-   "pos_last": 6
+   "freq": 0.00173,
+   "weight": 0.3936,
+   "pos_first": 5,
+   "pos_last": 3
   },
   "掌": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 10,
    "pos_last": 0
   },
   "读": {
    "count": 11,
-   "freq": 0.00177,
-   "weight": 0.4022,
+   "freq": 0.00173,
+   "weight": 0.3936,
    "pos_first": 0,
    "pos_last": 9
   },
-  "阿": {
-   "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
-   "pos_first": 6,
-   "pos_last": 0
-  },
   "面": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 3,
    "pos_last": 7
   },
   "滴": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 5,
    "pos_last": 1
   },
   "拍": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 1,
    "pos_last": 5
   },
-  "方": {
+  "友": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 4,
-   "pos_last": 3
+   "pos_last": 6
   },
   "九": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 8,
    "pos_last": 1
   },
   "克": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 0,
    "pos_last": 7
   },
   "创": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 3,
    "pos_last": 6
   },
-  "可": {
-   "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
-   "pos_first": 4,
-   "pos_last": 3
-  },
-  "慧": {
-   "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
-   "pos_first": 5,
-   "pos_last": 2
-  },
   "实": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 5,
    "pos_last": 1
   },
   "神": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 3,
    "pos_last": 5
   },
   "斋": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 0,
    "pos_last": 10
   },
   "灵": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 3,
    "pos_last": 7
   },
   "画": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 2,
    "pos_last": 4
   },
   "饭": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 1,
    "pos_last": 0
   },
   "文": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 2,
    "pos_last": 1
   },
   "轻": {
    "count": 10,
-   "freq": 0.00161,
-   "weight": 0.3835,
+   "freq": 0.00157,
+   "weight": 0.3753,
    "pos_first": 6,
    "pos_last": 2
   },
   "度": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 2,
    "pos_last": 3
   },
   "程": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 0,
    "pos_last": 7
   },
+  "租": {
+   "count": 9,
+   "freq": 0.00141,
+   "weight": 0.356,
+   "pos_first": 2,
+   "pos_last": 1
+  },
   "荣": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 6,
    "pos_last": 0
   },
   "视": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 1,
    "pos_last": 3
   },
   "地": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 1,
    "pos_last": 2
   },
-  "友": {
-   "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
-   "pos_first": 3,
-   "pos_last": 6
-  },
   "酷": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 8,
    "pos_last": 1
   },
   "吉": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 6,
    "pos_last": 1
   },
   "双": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 9,
    "pos_last": 0
   },
   "惠": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 6,
    "pos_last": 1
   },
   "源": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 0,
    "pos_last": 5
   },
   "林": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 2,
    "pos_last": 3
   },
   "活": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 0,
    "pos_last": 9
   },
   "股": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 0,
    "pos_last": 2
   },
   "宇": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 3,
    "pos_last": 4
   },
   "传": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 3,
    "pos_last": 1
   },
   "民": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 1,
    "pos_last": 3
   },
   "市": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 7,
    "pos_last": 0
   },
   "千": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 5,
    "pos_last": 3
   },
   "月": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 4,
    "pos_last": 0
   },
   "场": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 0,
    "pos_last": 9
   },
   "在": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 2,
    "pos_last": 0
   },
+  "教": {
+   "count": 9,
+   "freq": 0.00141,
+   "weight": 0.356,
+   "pos_first": 1,
+   "pos_last": 1
+  },
   "阅": {
    "count": 9,
-   "freq": 0.00145,
-   "weight": 0.3638,
+   "freq": 0.00141,
+   "weight": 0.356,
    "pos_first": 5,
    "pos_last": 1
   },
   "里": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 0,
    "pos_last": 4
   },
   "京": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 7,
    "pos_last": 1
   },
-  "租": {
+  "脉": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
+   "pos_first": 2,
+   "pos_last": 3
+  },
+  "帮": {
+   "count": 8,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 1,
-   "pos_last": 1
+   "pos_last": 6
   },
   "益": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 4,
    "pos_last": 4
   },
   "阳": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 3,
    "pos_last": 3
   },
   "器": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 0,
    "pos_last": 8
   },
   "雅": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 2,
    "pos_last": 5
   },
   "速": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 1,
    "pos_last": 2
   },
   "昌": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 0,
    "pos_last": 7
   },
   "永": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 8,
    "pos_last": 0
   },
   "盛": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 4,
    "pos_last": 2
   },
   "禾": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 1,
+   "pos_last": 4
+  },
+  "航": {
+   "count": 8,
+   "freq": 0.00126,
+   "weight": 0.3357,
+   "pos_first": 3,
    "pos_last": 4
   },
   "风": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 2,
    "pos_last": 2
   },
   "份": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 0,
    "pos_last": 8
   },
   "烟": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 0,
    "pos_last": 7
   },
+  "号": {
+   "count": 8,
+   "freq": 0.00126,
+   "weight": 0.3357,
+   "pos_first": 0,
+   "pos_last": 6
+  },
   "悦": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 5,
    "pos_last": 0
   },
   "气": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 0,
    "pos_last": 2
   },
   "钢": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 1,
    "pos_last": 0
   },
   "水": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 3,
    "pos_last": 1
   },
   "企": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 4,
    "pos_last": 1
   },
   "狗": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
+   "pos_first": 0,
+   "pos_last": 5
+  },
+  "机": {
+   "count": 8,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 0,
    "pos_last": 5
   },
   "琴": {
    "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
+   "freq": 0.00126,
+   "weight": 0.3357,
    "pos_first": 0,
    "pos_last": 7
   },
-  "教": {
-   "count": 8,
-   "freq": 0.00129,
-   "weight": 0.343,
-   "pos_first": 1,
-   "pos_last": 1
-  },
   "会": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 2,
    "pos_last": 3
   },
   "腾": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 5,
    "pos_last": 1
   },
   "虎": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 3,
    "pos_last": 1
   },
   "抖": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 6,
    "pos_last": 1
   },
-  "帮": {
-   "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
-   "pos_first": 0,
-   "pos_last": 6
-  },
   "七": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 6,
    "pos_last": 0
   },
   "明": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 1,
    "pos_last": 4
   },
   "道": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 0,
    "pos_last": 6
   },
   "游": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 2,
    "pos_last": 2
   },
   "格": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 3,
    "pos_last": 4
   },
   "鸿": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 4,
    "pos_last": 0
   },
   "喜": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 5,
    "pos_last": 0
   },
   "居": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 0,
    "pos_last": 6
   },
   "到": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 1,
    "pos_last": 3
   },
   "麦": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 3,
    "pos_last": 2
   },
   "宏": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 6,
    "pos_last": 1
   },
   "普": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 2,
    "pos_last": 1
   },
   "优": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 5,
    "pos_last": 0
   },
   "摩": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 4,
    "pos_last": 0
   },
   "佳": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
-   "pos_first": 2,
-   "pos_last": 4
-  },
-  "航": {
-   "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 2,
    "pos_last": 4
   },
   "农": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 1,
    "pos_last": 2
   },
   "轮": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 0,
    "pos_last": 3
   },
   "牌": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 0,
    "pos_last": 7
   },
   "际": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 0,
    "pos_last": 6
   },
   "开": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 3,
    "pos_last": 2
   },
-  "号": {
+  "迹": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
-   "pos_first": 0,
-   "pos_last": 6
+   "freq": 0.0011,
+   "weight": 0.314,
+   "pos_first": 1,
+   "pos_last": 4
   },
   "口": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 2,
    "pos_last": 0
   },
   "师": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 1,
    "pos_last": 4
   },
   "分": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 2,
    "pos_last": 2
   },
   "圈": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 0,
    "pos_last": 6
   },
   "台": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 1,
    "pos_last": 2
   },
   "钱": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 2,
+   "pos_last": 2
+  },
+  "原": {
+   "count": 7,
+   "freq": 0.0011,
+   "weight": 0.314,
+   "pos_first": 3,
    "pos_last": 2
   },
   "果": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 1,
    "pos_last": 2
   },
   "岛": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 0,
    "pos_last": 7
   },
   "番": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 4,
    "pos_last": 1
   },
-  "机": {
-   "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
-   "pos_first": 0,
-   "pos_last": 4
-  },
   "集": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 0,
    "pos_last": 2
   },
   "办": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 0,
    "pos_last": 6
   },
   "准": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 3,
    "pos_last": 3
   },
   "交": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 1,
    "pos_last": 4
   },
+  "社": {
+   "count": 7,
+   "freq": 0.0011,
+   "weight": 0.314,
+   "pos_first": 1,
+   "pos_last": 6
+  },
   "享": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 0,
    "pos_last": 3
   },
   "清": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 1,
    "pos_last": 1
   },
   "解": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 4,
    "pos_last": 1
   },
   "录": {
    "count": 7,
-   "freq": 0.00113,
-   "weight": 0.3208,
+   "freq": 0.0011,
+   "weight": 0.314,
    "pos_first": 2,
    "pos_last": 5
   },
   "巴": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 3,
    "pos_last": 1
   },
   "淘": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 5,
    "pos_last": 1
   },
-  "脉": {
-   "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
-   "pos_first": 1,
-   "pos_last": 3
-  },
   "搜": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 2
   },
   "众": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 3,
    "pos_last": 1
   },
   "货": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 2
   },
   "丰": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 2
   },
+  "商": {
+   "count": 6,
+   "freq": 0.00094,
+   "weight": 0.2907,
+   "pos_first": 2,
+   "pos_last": 0
+  },
   "六": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 4,
    "pos_last": 0
   },
   "森": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 1,
    "pos_last": 3
   },
   "课": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 1
   },
   "的": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 2
   },
   "冰": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 1,
    "pos_last": 0
   },
   "自": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 5,
+   "pos_last": 0
+  },
+  "养": {
+   "count": 6,
+   "freq": 0.00094,
+   "weight": 0.2907,
+   "pos_first": 4,
    "pos_last": 0
   },
   "路": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 4
   },
   "迪": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 2
   },
   "发": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 3
   },
   "石": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 1,
    "pos_last": 1
   },
   "超": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 5,
    "pos_last": 0
   },
   "汉": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 4,
    "pos_last": 0
   },
   "远": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 3
   },
   "捷": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 1,
    "pos_last": 4
   },
   "正": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 4,
    "pos_last": 0
   },
   "门": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 3
   },
+  "蓝": {
+   "count": 6,
+   "freq": 0.00094,
+   "weight": 0.2907,
+   "pos_first": 5,
+   "pos_last": 1
+  },
   "他": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 3
   },
   "者": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 4
   },
   "歌": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 1,
    "pos_last": 2
   },
   "士": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 4
   },
   "我": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 4,
    "pos_last": 2
   },
   "事": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 2
   },
   "梦": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 3
   },
-  "迹": {
-   "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
-   "pos_first": 0,
-   "pos_last": 4
-  },
   "木": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 3,
    "pos_last": 1
   },
   "加": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 3
   },
   "味": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 0
   },
+  "亚": {
+   "count": 6,
+   "freq": 0.00094,
+   "weight": 0.2907,
+   "pos_first": 3,
+   "pos_last": 2
+  },
   "间": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 5
   },
   "仔": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 0
   },
   "古": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 4,
    "pos_last": 0
   },
   "外": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 1,
    "pos_last": 2
   },
   "祥": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 1,
    "pos_last": 4
   },
   "凤": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 1,
    "pos_last": 1
   },
   "聚": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 5,
    "pos_last": 0
   },
-  "原": {
-   "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
-   "pos_first": 3,
-   "pos_last": 1
-  },
   "习": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 1
   },
+  "趣": {
+   "count": 6,
+   "freq": 0.00094,
+   "weight": 0.2907,
+   "pos_first": 2,
+   "pos_last": 2
+  },
+  "对": {
+   "count": 6,
+   "freq": 0.00094,
+   "weight": 0.2907,
+   "pos_first": 1,
+   "pos_last": 5
+  },
   "查": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 1,
    "pos_last": 3
   },
   "卡": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 1
   },
   "吧": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 6
   },
   "连": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 3
   },
   "喵": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 4
   },
   "主": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 5
   },
   "伴": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 2
   },
   "聊": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 6
   },
-  "社": {
+  "驾": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
-   "pos_first": 0,
-   "pos_last": 6
+   "freq": 0.00094,
+   "weight": 0.2907,
+   "pos_first": 5,
+   "pos_last": 1
   },
   "体": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 5,
    "pos_last": 1
   },
   "本": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 5
   },
   "练": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 1,
    "pos_last": 4
   },
   "票": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 2,
    "pos_last": 2
   },
   "暖": {
    "count": 6,
-   "freq": 0.00097,
-   "weight": 0.297,
+   "freq": 0.00094,
+   "weight": 0.2907,
    "pos_first": 0,
    "pos_last": 3
   },
   "品": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 3
   },
   "物": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 2
   },
   "选": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 5
   },
   "街": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 2
   },
   "回": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 1
   },
   "财": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 1
   },
-  "商": {
+  "猪": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
-   "pos_first": 2,
-   "pos_last": 0
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 1,
+   "pos_last": 2
   },
   "想": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 2
   },
   "用": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 2
   },
   "声": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 3
   },
   "招": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 2
   },
   "哈": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 1
   },
+  "苏": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 3,
+   "pos_last": 0
+  },
   "板": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 2
   },
   "步": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 3
   },
   "松": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 3,
    "pos_last": 1
   },
   "如": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 1
   },
   "房": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 3
   },
   "诚": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 3
   },
   "芯": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 2
   },
   "托": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 2
   },
   "强": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 3,
    "pos_last": 1
   },
   "赛": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 0
   },
   "数": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 3
   },
   "字": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 3
   },
   "必": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 3,
    "pos_last": 0
   },
   "胜": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 3,
    "pos_last": 2
   },
-  "蓝": {
-   "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
-   "pos_first": 4,
-   "pos_last": 1
-  },
   "真": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 0
   },
   "景": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 4
   },
   "五": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 3,
+   "pos_last": 0
+  },
+  "欧": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 5,
    "pos_last": 0
   },
   "珠": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 0
   },
   "临": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 3,
    "pos_last": 0
   },
   "表": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 4
   },
   "旅": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 1
   },
+  "屋": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 0,
+   "pos_last": 5
+  },
   "说": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 4
   },
   "布": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 1
   },
   "重": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 0
   },
   "铃": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 2
   },
   "问": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 3,
    "pos_last": 1
   },
   "伊": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 2
   },
   "鸡": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 2
   },
   "锅": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 4
   },
-  "亚": {
-   "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
-   "pos_first": 3,
-   "pos_last": 1
-  },
   "咖": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 1
   },
   "皇": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 3,
    "pos_last": 1
   },
   "食": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 1
   },
   "今": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 4,
    "pos_last": 0
   },
+  "环": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 0,
+   "pos_last": 3
+  },
   "霸": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 2
   },
   "笔": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 2
   },
   "药": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 3,
    "pos_last": 2
   },
   "阁": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 5
   },
   "张": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 3
   },
+  "粉": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 2,
+   "pos_last": 2
+  },
   "合": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 2
   },
   "省": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
+   "pos_last": 1
+  },
+  "丁": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 4,
    "pos_last": 1
   },
   "黑": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 0
   },
   "剪": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 4
   },
   "秀": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 2
   },
+  "盒": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 1,
+   "pos_last": 4
+  },
   "志": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 3
   },
-  "对": {
-   "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
-   "pos_first": 0,
-   "pos_last": 5
-  },
   "咕": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 2
   },
   "恋": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 4,
    "pos_last": 1
   },
   "职": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 2,
    "pos_last": 1
   },
   "移": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 4,
    "pos_last": 1
   },
   "彩": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 3,
    "pos_last": 1
   },
   "相": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 2
   },
+  "单": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 0,
+   "pos_last": 3
+  },
   "常": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 1,
+   "pos_last": 3
+  },
+  "玩": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 3
   },
   "遇": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 2
   },
   "校": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
    "pos_last": 0
+  },
+  "野": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 2,
+   "pos_last": 2
+  },
+  "谱": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
+   "pos_first": 0,
+   "pos_last": 3
   },
   "借": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 3
   },
-  "配": {
+  "题": {
    "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
-   "pos_first": 1,
-   "pos_last": 1
-  },
-  "院": {
-   "count": 5,
-   "freq": 0.00081,
-   "weight": 0.2712,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
    "pos_last": 5
   },
-  "拼": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 2,
-   "pos_last": 1
-  },
-  "猪": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
+  "配": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 1,
-   "pos_last": 2
-  },
-  "短": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 0,
-   "pos_last": 0
-  },
-  "满": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 1,
-   "pos_last": 2
-  },
-  "鸟": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 0,
-   "pos_last": 3
-  },
-  "顺": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 1,
-   "pos_last": 3
-  },
-  "兔": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 0,
-   "pos_last": 2
-  },
-  "为": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 0,
-   "pos_last": 3
-  },
-  "耀": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 0,
-   "pos_last": 2
-  },
-  "纪": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 2,
-   "pos_last": 2
-  },
-  "青": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 2,
-   "pos_last": 0
-  },
-  "深": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 2,
    "pos_last": 1
   },
-  "绿": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 3,
-   "pos_last": 1
-  },
-  "启": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 3,
-   "pos_last": 0
-  },
-  "零": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
-   "pos_first": 2,
-   "pos_last": 1
-  },
-  "导": {
-   "count": 4,
-   "freq": 0.00064,
-   "weight": 0.2425,
+  "典": {
+   "count": 5,
+   "freq": 0.00079,
+   "weight": 0.2654,
    "pos_first": 0,
-   "pos_last": 2
+   "pos_last": 4
   }
  },
  "char_pair_scores": {
   "世界": {
    "count": 9,
-   "lift": 330.76,
+   "lift": 338.75,
    "weight": 1.0
   },
   "生活": {
    "count": 9,
-   "lift": 282.32,
+   "lift": 289.14,
    "weight": 1.0
   },
   "健康": {
    "count": 8,
-   "lift": 191.11,
+   "lift": 195.72,
    "weight": 0.9428
   },
   "股份": {
    "count": 7,
-   "lift": 603.85,
+   "lift": 618.43,
    "weight": 0.8819
   },
   "国际": {
    "count": 7,
-   "lift": 248.44,
+   "lift": 254.44,
    "weight": 0.8819
   },
   "饭店": {
    "count": 7,
-   "lift": 241.54,
+   "lift": 234.35,
    "weight": 0.8819
   },
   "钢琴": {
    "count": 7,
-   "lift": 679.33,
+   "lift": 695.73,
    "weight": 0.8819
   },
   "医生": {
    "count": 7,
-   "lift": 98.81,
+   "lift": 96.38,
    "weight": 0.8819
   },
   "酒家": {
    "count": 6,
-   "lift": 56.04,
+   "lift": 53.01,
    "weight": 0.8165
   },
   "漫画": {
    "count": 6,
-   "lift": 207.03,
+   "lift": 212.03,
+   "weight": 0.8165
+  },
+  "智慧": {
+   "count": 6,
+   "lift": 150.85,
    "weight": 0.8165
   },
   "在线": {
    "count": 6,
-   "lift": 376.42,
+   "lift": 385.52,
    "weight": 0.8165
   },
   "掌上": {
    "count": 6,
-   "lift": 199.28,
+   "lift": 192.76,
    "weight": 0.8165
   },
   "腾讯": {
    "count": 5,
-   "lift": 341.26,
+   "lift": 349.51,
    "weight": 0.7454
   },
   "网易": {
    "count": 5,
-   "lift": 71.06,
+   "lift": 72.78,
    "weight": 0.7454
   },
   "之家": {
    "count": 5,
-   "lift": 55.46,
+   "lift": 55.22,
    "weight": 0.7454
   },
   "香烟": {
    "count": 5,
-   "lift": 194.09,
+   "lift": 198.78,
    "weight": 0.7454
   },
   "天气": {
    "count": 5,
-   "lift": 79.22,
-   "weight": 0.7454
-  },
-  "智慧": {
-   "count": 5,
-   "lift": 141.16,
+   "lift": 81.14,
    "weight": 0.7454
   },
   "租车": {
    "count": 5,
-   "lift": 168.78,
+   "lift": 153.65,
    "weight": 0.7454
   },
   "英语": {
    "count": 5,
-   "lift": 188.21,
+   "lift": 192.76,
    "weight": 0.7454
   },
   "剧场": {
    "count": 5,
-   "lift": 230.04,
+   "lift": 235.59,
    "weight": 0.7454
   },
   "集团": {
    "count": 5,
-   "lift": 369.7,
+   "lift": 378.63,
    "weight": 0.7454
   },
   "阿里": {
    "count": 4,
-   "lift": 310.55,
+   "lift": 289.14,
    "weight": 0.6667
   },
   "微信": {
    "count": 4,
-   "lift": 43.21,
+   "lift": 42.41,
    "weight": 0.6667
   },
   "抖音": {
    "count": 4,
-   "lift": 131.45,
+   "lift": 129.82,
    "weight": 0.6667
   },
   "美团": {
    "count": 4,
-   "lift": 60.89,
+   "lift": 62.36,
    "weight": 0.6667
   },
   "滴滴": {
    "count": 4,
-   "lift": 248.44,
+   "lift": 254.44,
    "weight": 0.6667
   },
   "小米": {
    "count": 4,
-   "lift": 22.83,
+   "lift": 22.4,
    "weight": 0.6667
   },
   "完美": {
    "count": 4,
-   "lift": 182.68,
+   "lift": 187.09,
    "weight": 0.6667
   },
   "得到": {
    "count": 4,
-   "lift": 295.76,
+   "lift": 302.9,
    "weight": 0.6667
   },
   "轮胎": {
    "count": 4,
-   "lift": 887.29,
+   "lift": 908.71,
    "weight": 0.6667
   },
   "咖啡": {
    "count": 4,
-   "lift": 1242.2,
+   "lift": 1272.2,
    "weight": 0.6667
   },
   "企业": {
    "count": 4,
-   "lift": 147.88,
+   "lift": 151.45,
    "weight": 0.6667
   },
   "酷狗": {
    "count": 4,
-   "lift": 345.06,
+   "lift": 353.39,
    "weight": 0.6667
   },
   "移动": {
    "count": 4,
-   "lift": 331.25,
+   "lift": 339.25,
    "weight": 0.6667
   },
   "潮汐": {
    "count": 4,
-   "lift": 1552.75,
+   "lift": 1590.25,
    "weight": 0.6667
   },
   "智行": {
    "count": 4,
-   "lift": 75.28,
+   "lift": 69.14,
    "weight": 0.6667
   },
   "全能": {
    "count": 4,
-   "lift": 147.88,
+   "lift": 151.45,
    "weight": 0.6667
   },
   "车主": {
    "count": 4,
-   "lift": 180.03,
+   "lift": 184.38,
    "weight": 0.6667
   },
   "同城": {
    "count": 4,
-   "lift": 103.52,
+   "lift": 99.78,
    "weight": 0.6667
   },
   "精灵": {
    "count": 4,
-   "lift": 146.14,
+   "lift": 149.67,
    "weight": 0.6667
   },
   "公交": {
    "count": 4,
-   "lift": 322.65,
+   "lift": 330.44,
    "weight": 0.6667
   },
   "来音": {
    "count": 4,
-   "lift": 57.51,
+   "lift": 56.79,
    "weight": 0.6667
   },
   "睡眠": {
    "count": 4,
-   "lift": 1552.75,
+   "lift": 1590.25,
    "weight": 0.6667
   },
   "校园": {
    "count": 4,
-   "lift": 354.91,
+   "lift": 363.49,
+   "weight": 0.6667
+  },
+  "医考": {
+   "count": 4,
+   "lift": 63.77,
    "weight": 0.6667
   },
   "记录": {
    "count": 4,
-   "lift": 186.8,
+   "lift": 191.31,
    "weight": 0.6667
   },
   "澎程": {
    "count": 4,
-   "lift": 690.11,
+   "lift": 706.78,
    "weight": 0.6667
   },
   "淘宝": {
    "count": 3,
-   "lift": 81.72,
+   "lift": 83.7,
    "weight": 0.5774
   },
   "天猫": {
    "count": 3,
-   "lift": 19.01,
+   "lift": 19.47,
    "weight": 0.5774
   },
   "京东": {
    "count": 3,
-   "lift": 155.27,
+   "lift": 159.02,
    "weight": 0.5774
   },
   "多多": {
    "count": 3,
-   "lift": 82.81,
+   "lift": 84.81,
    "weight": 0.5774
   },
   "百度": {
    "count": 3,
-   "lift": 129.4,
+   "lift": 124.73,
    "weight": 0.5774
   },
   "荣耀": {
    "count": 3,
-   "lift": 517.58,
+   "lift": 530.08,
    "weight": 0.5774
   },
   "讯飞": {
    "count": 3,
-   "lift": 102.38,
+   "lift": 97.86,
    "weight": 0.5774
   },
   "金山": {
    "count": 3,
-   "lift": 59.72,
+   "lift": 58.72,
    "weight": 0.5774
   },
   "未来": {
    "count": 3,
-   "lift": 388.19,
+   "lift": 397.56,
    "weight": 0.5774
   },
   "蚂蚁": {
    "count": 3,
-   "lift": 1552.75,
+   "lift": 1590.25,
    "weight": 0.5774
   },
   "日记": {
    "count": 3,
-   "lift": 42.64,
+   "lift": 43.67,
    "weight": 0.5774
   },
   "星云": {
    "count": 3,
-   "lift": 17.7,
+   "lift": 16.45,
    "weight": 0.5774
   },
   "纵横": {
    "count": 3,
-   "lift": 2070.33,
+   "lift": 2120.33,
    "weight": 0.5774
   },
   "中华": {
    "count": 3,
-   "lift": 22.18,
+   "lift": 21.99,
    "weight": 0.5774
   },
   "熊猫": {
    "count": 3,
-   "lift": 310.55,
+   "lift": 238.54,
    "weight": 0.5774
   },
   "电池": {
    "count": 3,
-   "lift": 365.35,
+   "lift": 280.63,
    "weight": 0.5774
   },
   "小白": {
    "count": 3,
-   "lift": 21.08,
+   "lift": 20.67,
    "weight": 0.5774
   },
   "影音": {
    "count": 3,
-   "lift": 49.29,
+   "lift": 48.68,
    "weight": 0.5774
   },
   "星座": {
    "count": 3,
-   "lift": 230.04,
+   "lift": 219.34,
    "weight": 0.5774
   },
   "柠檬": {
    "count": 3,
-   "lift": 2070.33,
+   "lift": 2120.33,
    "weight": 0.5774
   },
   "火锅": {
    "count": 3,
-   "lift": 266.19,
+   "lift": 272.61,
    "weight": 0.5774
   },
   "和平": {
    "count": 3,
-   "lift": 129.4,
+   "lift": 132.52,
    "weight": 0.5774
   },
   "新华": {
    "count": 3,
-   "lift": 33.27,
+   "lift": 34.08,
    "weight": 0.5774
   },
   "摩托": {
    "count": 3,
-   "lift": 532.37,
+   "lift": 545.23,
    "weight": 0.5774
   },
   "短剧": {
    "count": 3,
-   "lift": 310.55,
+   "lift": 318.05,
    "weight": 0.5774
   },
   "漫剧": {
    "count": 3,
-   "lift": 69.01,
+   "lift": 70.68,
    "weight": 0.5774
   },
   "三国": {
    "count": 3,
-   "lift": 35.49,
+   "lift": 36.35,
    "weight": 0.5774
   },
   "咪咕": {
    "count": 3,
-   "lift": 1242.2,
+   "lift": 1272.2,
    "weight": 0.5774
   },
   "无忧": {
    "count": 3,
-   "lift": 388.19,
+   "lift": 397.56,
    "weight": 0.5774
   },
   "扫描": {
    "count": 3,
-   "lift": 1552.75,
+   "lift": 1590.25,
    "weight": 0.5774
   },
   "空间": {
    "count": 3,
-   "lift": 282.32,
+   "lift": 265.04,
    "weight": 0.5774
   },
   "我的": {
    "count": 3,
-   "lift": 517.58,
+   "lift": 530.08,
    "weight": 0.5774
   },
   "月相": {
    "count": 3,
-   "lift": 414.07,
+   "lift": 424.07,
    "weight": 0.5774
   },
   "聚宝": {
    "count": 3,
-   "lift": 81.72,
+   "lift": 83.7,
    "weight": 0.5774
   },
   "实时": {
    "count": 3,
-   "lift": 155.28,
+   "lift": 146.79,
    "weight": 0.5774
   },
   "音频": {
    "count": 3,
-   "lift": 172.53,
+   "lift": 170.38,
    "weight": 0.5774
   },
   "今日": {
    "count": 3,
-   "lift": 162.03,
+   "lift": 165.94,
    "weight": 0.5774
   },
   "学习": {
    "count": 3,
-   "lift": 155.28,
+   "lift": 151.45,
    "weight": 0.5774
   },
   "民宿": {
    "count": 3,
-   "lift": 690.11,
+   "lift": 706.78,
    "weight": 0.5774
   },
   "地铁": {
    "count": 3,
-   "lift": 517.58,
+   "lift": 530.08,
    "weight": 0.5774
   },
   "阳光": {
    "count": 3,
-   "lift": 110.91,
+   "lift": 108.43,
    "weight": 0.5774
   },
   "驾考": {
    "count": 3,
-   "lift": 274.01,
+   "lift": 167.39,
    "weight": 0.5774
   },
   "测测": {
    "count": 3,
-   "lift": 153.99,
+   "lift": 157.71,
    "weight": 0.5774
   },
   "星空": {
    "count": 3,
-   "lift": 62.74,
+   "lift": 54.84,
    "weight": 0.5774
   },
   "考试": {
    "count": 3,
-   "lift": 274.01,
+   "lift": 251.09,
    "weight": 0.5774
   },
   "解压": {
    "count": 3,
-   "lift": 887.29,
+   "lift": 908.71,
    "weight": 0.5774
   },
   "日常": {
    "count": 3,
-   "lift": 162.03,
+   "lift": 165.94,
    "weight": 0.5774
   },
   "光影": {
    "count": 3,
-   "lift": 63.38,
+   "lift": 61.96,
    "weight": 0.5774
   },
   "畅听": {
    "count": 3,
-   "lift": 388.19,
+   "lift": 366.98,
    "weight": 0.5774
   },
   "吉他": {
    "count": 3,
-   "lift": 345.06,
+   "lift": 353.39,
    "weight": 0.5774
   },
   "体重": {
    "count": 3,
-   "lift": 621.1,
+   "lift": 636.1,
    "weight": 0.5774
   },
   "每日": {
    "count": 3,
-   "lift": 270.04,
+   "lift": 276.57,
    "weight": 0.5774
   },
   "精选": {
    "count": 3,
-   "lift": 219.21,
-   "weight": 0.5774
-  },
-  "医考": {
-   "count": 3,
-   "lift": 54.8,
+   "lift": 224.51,
    "weight": 0.5774
   },
   "丁香": {
    "count": 3,
-   "lift": 232.91,
+   "lift": 190.83,
    "weight": 0.5774
   },
   "暖暖": {
    "count": 3,
-   "lift": 517.58,
+   "lift": 530.08,
    "weight": 0.5774
   },
   "传奇": {
    "count": 3,
-   "lift": 129.4,
+   "lift": 132.52,
    "weight": 0.5774
   },
   "黄金": {
    "count": 3,
-   "lift": 70.58,
+   "lift": 69.39,
    "weight": 0.5774
   }
  },
@@ -3377,181 +3377,181 @@
  "industry_length_dist": {},
  "industry_sample_sizes": {},
  "pinyin_initial_dist": {
-  "y": 0.0981,
-  "h": 0.085,
-  "z": 0.0744,
-  "x": 0.0705,
-  "s": 0.0676,
-  "j": 0.0667,
-  "d": 0.0589,
-  "l": 0.0589,
-  "m": 0.0536,
-  "w": 0.0493,
-  "t": 0.0469,
-  "b": 0.0406,
-  "q": 0.0357,
-  "c": 0.0338,
-  "f": 0.03,
-  "g": 0.0295,
-  "k": 0.028,
+  "y": 0.1002,
+  "h": 0.0842,
+  "z": 0.0747,
+  "x": 0.07,
+  "s": 0.0695,
+  "j": 0.0671,
+  "l": 0.0586,
+  "d": 0.0582,
+  "m": 0.053,
+  "w": 0.0482,
+  "t": 0.0463,
+  "b": 0.0407,
+  "q": 0.035,
+  "c": 0.0336,
+  "f": 0.0303,
+  "g": 0.0298,
+  "k": 0.0279,
   "a": 0.0203,
-  "p": 0.0179,
-  "n": 0.015,
-  "r": 0.014,
-  "e": 0.0034,
-  "o": 0.0019
+  "p": 0.0175,
+  "r": 0.0147,
+  "n": 0.0147,
+  "e": 0.0033,
+  "o": 0.0024
  },
  "pinyin_syllable_dist": {
-  "yi": 0.019,
-  "shi": 0.01803,
-  "ji": 0.01658,
-  "zhi": 0.01369,
-  "li": 0.01336,
-  "xiao": 0.01288,
-  "wei": 0.0124,
-  "qi": 0.0124,
-  "da": 0.01191,
-  "xin": 0.01127,
-  "yu": 0.01095,
-  "jia": 0.0103,
-  "ke": 0.00998,
-  "yuan": 0.00998,
-  "hua": 0.00966,
-  "xiang": 0.00966,
-  "xing": 0.0095,
-  "dian": 0.00918,
-  "tong": 0.00886,
-  "tian": 0.00869,
-  "bao": 0.00853,
-  "jie": 0.00853,
-  "you": 0.00853,
-  "sheng": 0.00853,
-  "cheng": 0.00821,
-  "fu": 0.00757,
-  "jian": 0.00757,
-  "jing": 0.00741,
-  "hui": 0.00725,
-  "zhong": 0.00725,
-  "yun": 0.00725,
-  "xi": 0.00708,
+  "yi": 0.01886,
+  "shi": 0.01776,
+  "ji": 0.01682,
+  "zhi": 0.01352,
+  "li": 0.01305,
+  "xiao": 0.01305,
+  "qi": 0.01258,
+  "wei": 0.01226,
+  "da": 0.01211,
+  "xin": 0.01132,
+  "yu": 0.011,
+  "jia": 0.01053,
+  "xing": 0.0099,
+  "ke": 0.0099,
+  "yuan": 0.0099,
+  "hua": 0.00943,
+  "xiang": 0.00943,
+  "tong": 0.00928,
+  "dian": 0.00928,
+  "you": 0.00896,
+  "bao": 0.00849,
+  "tian": 0.00849,
+  "jie": 0.00833,
+  "sheng": 0.00833,
+  "cheng": 0.00817,
+  "fu": 0.00786,
+  "hui": 0.00739,
+  "jian": 0.00739,
+  "jing": 0.00723,
+  "zhong": 0.00723,
+  "yun": 0.00723,
+  "xi": 0.00723,
   "yin": 0.0066,
-  "mei": 0.00644,
-  "wang": 0.00628,
-  "jin": 0.00628,
-  "de": 0.00612,
-  "ying": 0.00612,
-  "guo": 0.00612,
-  "zhang": 0.00612,
-  "tai": 0.00596,
-  "ju": 0.00596,
-  "he": 0.00596,
-  "dong": 0.0058,
-  "di": 0.0058,
-  "yue": 0.0058,
-  "shu": 0.00564,
-  "tu": 0.00564,
-  "si": 0.00564,
-  "wu": 0.00547,
-  "lian": 0.00547,
-  "jiu": 0.00547,
-  "mi": 0.00531,
-  "jiao": 0.00531,
-  "yan": 0.00515,
-  "ling": 0.00515,
-  "chang": 0.00515,
-  "guang": 0.00515,
-  "gu": 0.00499,
-  "bai": 0.00499,
-  "tang": 0.00499,
-  "ye": 0.00499,
-  "ma": 0.00483,
-  "qing": 0.00483,
-  "an": 0.00483,
-  "hai": 0.00483,
-  "dou": 0.00467,
-  "huo": 0.00467,
-  "bei": 0.00467,
-  "dao": 0.00467,
-  "zi": 0.00467,
-  "hong": 0.00451,
-  "le": 0.00451,
-  "ge": 0.00451,
-  "zhou": 0.00451,
-  "gong": 0.00451,
-  "ban": 0.00435,
-  "feng": 0.00435,
-  "hao": 0.00435,
-  "ba": 0.00419,
-  "ya": 0.00419,
-  "xian": 0.00403,
-  "bo": 0.00403,
-  "hu": 0.00403,
-  "xue": 0.00403,
-  "fei": 0.00403,
-  "lu": 0.00403,
-  "fang": 0.00403,
-  "fan": 0.00403,
-  "mao": 0.00386,
-  "man": 0.00386,
-  "shang": 0.00386,
-  "wan": 0.00386,
-  "ren": 0.00386,
-  "qian": 0.00386,
-  "zhu": 0.0037,
-  "ri": 0.0037,
-  "che": 0.0037,
-  "quan": 0.0037,
-  "er": 0.00354,
-  "shan": 0.00354,
-  "shou": 0.00338,
-  "du": 0.00338,
-  "bi": 0.00338,
-  "pai": 0.00338,
-  "san": 0.00338,
-  "yang": 0.00338,
-  "su": 0.00338,
-  "fen": 0.00338,
-  "lai": 0.00322,
-  "cha": 0.00322,
-  "kang": 0.00322,
-  "mo": 0.00306,
-  "xun": 0.00306,
-  "shen": 0.00306,
-  "ai": 0.0029,
-  "mai": 0.0029,
-  "han": 0.0029,
-  "gao": 0.0029,
-  "lao": 0.0029,
-  "heng": 0.0029,
-  "zhen": 0.0029,
-  "chuan": 0.0029,
-  "duo": 0.00274,
-  "jiang": 0.00274,
-  "long": 0.00274,
-  "kong": 0.00274,
-  "huang": 0.00274,
-  "wen": 0.00274,
-  "lou": 0.00274,
-  "zai": 0.00274,
-  "ting": 0.00274,
-  "kao": 0.00274,
-  "pin": 0.00258,
-  "kuai": 0.00258,
-  "cai": 0.00258,
-  "bu": 0.00258,
-  "rui": 0.00258,
-  "chun": 0.00258,
-  "lin": 0.00258,
-  "nan": 0.00258,
-  "guan": 0.00258,
-  "miao": 0.00258,
-  "pu": 0.00242,
-  "qiu": 0.00242,
-  "mian": 0.00242,
-  "rong": 0.00242,
-  "yao": 0.00242,
-  "lv": 0.00242,
-  "gou": 0.00242
+  "wang": 0.00629,
+  "mei": 0.00629,
+  "jin": 0.00629,
+  "de": 0.00597,
+  "ying": 0.00597,
+  "guo": 0.00597,
+  "he": 0.00597,
+  "zhang": 0.00597,
+  "si": 0.00582,
+  "tai": 0.00582,
+  "ju": 0.00582,
+  "yue": 0.00582,
+  "dong": 0.00566,
+  "di": 0.00566,
+  "wu": 0.0055,
+  "shu": 0.0055,
+  "tu": 0.0055,
+  "jiu": 0.0055,
+  "lian": 0.00535,
+  "jiao": 0.00535,
+  "yan": 0.00519,
+  "mi": 0.00519,
+  "guang": 0.00519,
+  "bai": 0.00503,
+  "an": 0.00503,
+  "ling": 0.00503,
+  "ye": 0.00503,
+  "chang": 0.00503,
+  "gu": 0.00487,
+  "le": 0.00487,
+  "tang": 0.00487,
+  "dou": 0.00472,
+  "ma": 0.00472,
+  "qing": 0.00472,
+  "hai": 0.00472,
+  "gong": 0.00472,
+  "huo": 0.00456,
+  "bei": 0.00456,
+  "dao": 0.00456,
+  "zi": 0.00456,
+  "hong": 0.0044,
+  "hao": 0.0044,
+  "ge": 0.0044,
+  "zhou": 0.0044,
+  "ban": 0.00424,
+  "feng": 0.00424,
+  "ya": 0.00424,
+  "ren": 0.00424,
+  "ba": 0.00409,
+  "xue": 0.00409,
+  "fei": 0.00409,
+  "shang": 0.00409,
+  "fang": 0.00409,
+  "xian": 0.00393,
+  "bo": 0.00393,
+  "hu": 0.00393,
+  "wan": 0.00393,
+  "lu": 0.00393,
+  "fan": 0.00393,
+  "mao": 0.00377,
+  "zhu": 0.00377,
+  "man": 0.00377,
+  "qian": 0.00377,
+  "yang": 0.00362,
+  "ri": 0.00362,
+  "che": 0.00362,
+  "quan": 0.00362,
+  "shou": 0.00346,
+  "er": 0.00346,
+  "shan": 0.00346,
+  "su": 0.00346,
+  "fen": 0.00346,
+  "du": 0.0033,
+  "bi": 0.0033,
+  "pai": 0.0033,
+  "san": 0.0033,
+  "mai": 0.00314,
+  "lai": 0.00314,
+  "shen": 0.00314,
+  "cha": 0.00314,
+  "kang": 0.00314,
+  "mo": 0.00299,
+  "xun": 0.00299,
+  "jiang": 0.00299,
+  "kao": 0.00299,
+  "ai": 0.00283,
+  "han": 0.00283,
+  "zhao": 0.00283,
+  "gao": 0.00283,
+  "lao": 0.00283,
+  "bu": 0.00283,
+  "heng": 0.00283,
+  "zhen": 0.00283,
+  "chuan": 0.00283,
+  "kong": 0.00283,
+  "huang": 0.00283,
+  "ting": 0.00283,
+  "duo": 0.00267,
+  "long": 0.00267,
+  "wen": 0.00267,
+  "lou": 0.00267,
+  "zai": 0.00267,
+  "pin": 0.00252,
+  "pu": 0.00252,
+  "kuai": 0.00252,
+  "cai": 0.00252,
+  "la": 0.00252,
+  "rong": 0.00252,
+  "yao": 0.00252,
+  "lv": 0.00252,
+  "rui": 0.00252,
+  "chun": 0.00252,
+  "lin": 0.00252,
+  "nan": 0.00252,
+  "lan": 0.00252,
+  "guan": 0.00252,
+  "miao": 0.00252
  },
  "pinyin_style_dist": {
   "creative": 0.6237,
@@ -3866,6 +3866,7 @@
    "一致魔芋",
    "一诺威",
    "一起作业",
+   "一起当家",
    "一键",
    "一键清理",
    "一鸣食品",
@@ -4031,6 +4032,7 @@
    "上大",
    "上实医药",
    "上实发展",
+   "上岸熊",
    "上峰材料",
    "上工申贝",
    "上普",
@@ -4141,6 +4143,7 @@
    "东宝生物",
    "东富龙",
    "东尼",
+   "东尼电子",
    "东山精密",
    "东岳硅材",
    "东微半导",
@@ -4605,6 +4608,7 @@
    "之江生物",
    "之禾",
    "乌苏啤酒",
+   "乐乐捕鱼",
    "乐乐茶",
    "乐享借",
    "乐信药业",
@@ -4668,6 +4672,7 @@
    "二六三",
    "二狗",
    "二重",
+   "云中苏大",
    "云中马",
    "云之家",
    "云从",
@@ -4800,6 +4805,7 @@
    "亲小禾",
    "亲邻开门",
    "人乐退",
+   "人人片单",
    "人卫",
    "人呢",
    "人教口语",
@@ -5168,7 +5174,9 @@
    "兴隆街四合院",
    "兴齐眼药",
    "养元饮品",
+   "养基",
    "养基宝",
+   "养教有方",
    "兼职猫",
    "兽课网",
    "冀东装备",
@@ -5203,6 +5211,7 @@
    "冰峰",
    "冰川网络",
    "冰轮环境",
+   "冲粉啦",
    "冷酸灵",
    "净雅餐饮",
    "准准",
@@ -5483,6 +5492,7 @@
    "华发",
    "华图在线",
    "华图山鼎",
+   "华图科技",
    "华域汽车",
    "华培动力",
    "华塑",
@@ -5812,6 +5822,7 @@
    "友好",
    "友空间",
    "友讯达",
+   "友趣安驾",
    "友车科技",
    "友邦吊顶",
    "友阿",
@@ -5864,6 +5875,7 @@
    "可可",
    "可可英语",
    "可孚医疗",
+   "可孚孚探",
    "可川科技",
    "可灵",
    "可立克",
@@ -5969,6 +5981,7 @@
    "启明星辰",
    "启环",
    "启禾公考",
+   "启设",
    "启迪设计",
    "吴良材眼镜",
    "吴裕泰茶庄",
@@ -6153,6 +6166,7 @@
    "国投丰乐",
    "国投智能",
    "国投电力",
+   "国投电子",
    "国投资本",
    "国新健康",
    "国新能源",
@@ -6355,6 +6369,7 @@
    "大洋电机",
    "大港",
    "大湖",
+   "大烨",
    "大烨智能",
    "大理洱宝",
    "大疆",
@@ -6411,6 +6426,7 @@
    "天和防务",
    "天喻",
    "天圣",
+   "天圣制药",
    "天地在线",
    "天地数码",
    "天地源",
@@ -6919,11 +6935,13 @@
    "富邦科技",
    "寒武纪",
    "寒锐钴业",
+   "对决王城",
    "寺库",
    "寿仙谷",
    "小丑牌",
    "小乖解压",
    "小云雀",
+   "小兵学棋",
    "小决定",
    "小北云",
    "小号手",
@@ -6961,6 +6979,7 @@
    "小肠陈",
    "小肥羊",
    "小花借款",
+   "小豆",
    "小豆苗",
    "小象",
    "小赢卡贷",
@@ -7110,6 +7129,7 @@
    "帝欧水华",
    "帝科",
    "帝豪香烟",
+   "帮忙趣",
    "常友科技",
    "常宝",
    "常山北明",
@@ -7471,6 +7491,7 @@
    "思看科技",
    "思科瑞",
    "思维列控",
+   "思维盒",
    "思美传媒",
    "思语",
    "思进智能",
@@ -7709,6 +7730,7 @@
    "指南针",
    "挖财",
    "挖金客",
+   "挥杆有谱",
    "振东制药",
    "振华",
    "振华新材",
@@ -7769,6 +7791,8 @@
    "攀渝钛业",
    "支付宝",
    "收钱吧",
+   "收音机",
+   "改改小屋",
    "放心借",
    "敏芯",
    "教育汇",
@@ -7983,6 +8007,7 @@
    "日辰",
    "日迦美容",
    "旧书街",
+   "早起了么",
    "旭光电子",
    "旭升",
    "旭杰科技",
@@ -7994,6 +8019,7 @@
    "时代电气",
    "时光小屋",
    "时创能源",
+   "时序环",
    "时新快餐店",
    "时空科技",
    "时间廊",
@@ -8111,6 +8137,7 @@
    "春雨医生",
    "春雪食品",
    "春风动力",
+   "昭昭医考",
    "昭衍新药",
    "昱能科技",
    "显盈科技",
@@ -8217,6 +8244,7 @@
    "曼卡龙",
    "曼恩斯特",
    "最佳球会",
+   "最右",
    "最美",
    "月城公交",
    "月球兔",
@@ -8432,6 +8460,7 @@
    "橡子星座",
    "欢乐家",
    "欢乐歌房",
+   "欢瑞",
    "欢瑞世纪",
    "欣兴工具",
    "欣旺达",
@@ -8447,6 +8476,7 @@
    "欧圣电气",
    "欧康医药",
    "欧拉",
+   "欧拉讲题",
    "欧普康视",
    "欧普泰",
    "欧普照明",
@@ -8650,6 +8680,7 @@
    "江苏金租",
    "江苏银行",
    "江苏雷利",
+   "江西智慧",
    "江西铜业",
    "江西长运",
    "江钨装备",
@@ -8753,6 +8784,7 @@
    "泰金新能",
    "泰鸿万立",
    "泰鹏智能",
+   "泳池",
    "泸天化",
    "泸州老窖",
    "泽宇智能",
@@ -8873,6 +8905,7 @@
    "浪潮信息",
    "浪潮软件",
    "浪莎",
+   "浮光",
    "浮现",
    "海亮",
    "海优新材",
@@ -9296,6 +9329,7 @@
    "率土之滨",
    "玉田老酒",
    "玉禾田",
+   "玉虚宫",
    "玉露春",
    "玉马科技",
    "玉龙",
@@ -9506,6 +9540,7 @@
    "百词斩",
    "百诚医药",
    "百达屋",
+   "百达星系",
    "百达精工",
    "百迈科",
    "百通能源",
@@ -9656,6 +9691,7 @@
    "碳云智能",
    "碳元",
    "磁谷科技",
+   "社保通",
    "祐康食品",
    "祖名",
    "神仙外企",
@@ -9746,6 +9782,7 @@
    "秀动",
    "秀厂",
    "秀强",
+   "私人",
    "秉扬科技",
    "秋乐种业",
    "秋林",
@@ -9812,6 +9849,7 @@
    "科马材料",
    "秒剪",
    "秘塔",
+   "租号玩",
    "租租车",
    "秦安",
    "秦川机床",
@@ -9833,6 +9871,7 @@
    "空港",
    "穿梭",
    "穿越火线",
+   "窑工逆研",
    "立中",
    "立华",
    "立新能源",
@@ -9875,6 +9914,7 @@
    "粤万年青",
    "粤传媒",
    "粤医保",
+   "粤商通",
    "粤宏远",
    "粤桂",
    "粤泰",
@@ -10236,6 +10276,7 @@
    "能科科技",
    "能辉科技",
    "脉脉",
+   "脉脉心率",
    "脑白金",
    "腕上",
    "腾亚精工",
@@ -10301,6 +10342,7 @@
    "航材",
    "航民",
    "航班",
+   "航空补丁",
    "航通",
    "航锦科技",
    "航高",
@@ -10328,6 +10370,7 @@
    "艾隆科技",
    "节奏音符",
    "节拍器",
+   "节能",
    "节能国祯",
    "节能环境",
    "节能铁汉",
@@ -10518,6 +10561,7 @@
    "蓝科高新",
    "蓝箭电子",
    "蓝色光标",
+   "蓝色星原",
    "蓝英装备",
    "蓝马集",
    "蓝黛科技",
@@ -10560,6 +10604,7 @@
    "融捷",
    "融捷健康",
    "融通金",
+   "融金通",
    "蠡湖",
    "行云科技",
    "行动教育",
@@ -10808,6 +10853,7 @@
    "路通",
    "车来了",
    "车轮",
+   "轨形",
    "转换猫",
    "转转",
    "软控",
@@ -10900,6 +10946,7 @@
    "迪阿",
    "迪马",
    "迷住",
+   "迹听",
    "追书神器",
    "追番社",
    "追觅科技",
@@ -10935,6 +10982,7 @@
    "通葡",
    "通裕重工",
    "通达",
+   "通达信",
    "通达创智",
    "通达动力",
    "通达海",
@@ -11353,6 +11401,7 @@
    "阿科力",
    "阿莱德",
    "阿虎医考",
+   "阿那亚",
    "阿里",
    "阿里云",
    "阿里巴巴",
@@ -11386,6 +11435,7 @@
    "隆鑫通用",
    "随手记",
    "随时赚",
+   "随申行",
    "隐骑",
    "隧道",
    "雁门清高",
@@ -11460,6 +11510,7 @@
    "青年莲花汽车",
    "青木科技",
    "青松建化",
+   "青海春天",
    "青矩技术",
    "青藤之恋",
    "青达环保",
@@ -11539,6 +11590,7 @@
    "飞沃科技",
    "飞牛",
    "飞猪",
+   "飞猪酒店",
    "飞科电器",
    "飞荣达",
    "飞跃",
@@ -11549,6 +11601,7 @@
    "飞龙契约",
    "食卡卡",
    "食口福",
+   "饥困荒野",
    "饭角",
    "饿了么",
    "馄饨侯",
@@ -11589,6 +11642,7 @@
    "驰宏锌锗",
    "驰诚",
    "驱动力",
+   "驾照考典",
    "驾照考试",
    "驾考",
    "驾考宝典",
@@ -19660,412 +19714,464 @@
    "chugan": "出杆",
    "xiongmaolashen": "熊猫拉伸",
    "yehangpiaojia": "夜航票夹",
-   "shengxue": "升学"
+   "shengxue": "升学",
+   "jieneng": "节能",
+   "huanrui": "欢瑞",
+   "tianshengzhiyao": "天圣制药",
+   "huatukeji": "华图科技",
+   "qishe": "启设",
+   "guotoudianzi": "国投电子",
+   "dongnidianzi": "东尼电子",
+   "xiaodou": "小豆",
+   "lansexingyuan": "蓝色星原",
+   "jikunhuangye": "饥困荒野",
+   "lelebuyu": "乐乐捕鱼",
+   "rongjintong": "融金通",
+   "bangmangqu": "帮忙趣",
+   "chongfenla": "冲粉啦",
+   "siweihe": "思维盒",
+   "yaogongniyan": "窑工逆研",
+   "baidaxingxi": "百达星系",
+   "feizhujiudian": "飞猪酒店",
+   "suishenxing": "随申行",
+   "jiazhaokaodian": "驾照考典",
+   "yueshangtong": "粤商通",
+   "shebaotong": "社保通",
+   "yuxugong": "玉虚宫",
+   "maimaixinlv": "脉脉心率",
+   "huiganyoupu": "挥杆有谱",
+   "gaigaixiaowu": "改改小屋",
+   "hangkongbuding": "航空补丁",
+   "youquanjia": "友趣安驾",
+   "zuhaowan": "租号玩",
+   "yiqidangjia": "一起当家",
+   "yongchi": "泳池",
+   "anaya": "阿那亚",
+   "zaoqileme": "早起了么",
+   "yangji": "养基",
+   "tongdaxin": "通达信",
+   "duijuewangcheng": "对决王城",
+   "xiaobingxueqi": "小兵学棋",
+   "guixing": "轨形",
+   "yunzhongsuda": "云中苏大",
+   "oulajiangti": "欧拉讲题",
+   "jiangxizhihui": "江西智慧",
+   "shanganxiong": "上岸熊",
+   "zhaozhaoyikao": "昭昭医考",
+   "qinghaichuntian": "青海春天",
+   "renrenpiandan": "人人片单",
+   "shixuhuan": "时序环",
+   "siren": "私人",
+   "shouyinji": "收音机",
+   "zuiyou": "最右",
+   "yangjiaoyoufang": "养教有方",
+   "jiting": "迹听",
+   "kefufutan": "可孚孚探"
   },
   "note": "推荐引擎生成候选后应先查碰撞：exact -> 剔除; phonetic -> 强降权或剔除"
  },
  "recommendation_weights": {
   "w_char": {
    "小": 1.0,
-   "天": 0.8489,
-   "大": 0.7952,
-   "云": 0.7573,
-   "宝": 0.7475,
-   "家": 0.7174,
-   "通": 0.7174,
-   "美": 0.7071,
-   "中": 0.6642,
-   "华": 0.6417,
-   "海": 0.6417,
-   "音": 0.6301,
-   "星": 0.6301,
-   "安": 0.6183,
-   "微": 0.6063,
-   "书": 0.6063,
-   "乐": 0.6063,
-   "国": 0.6063,
-   "金": 0.5941,
-   "信": 0.5816,
-   "易": 0.5816,
-   "日": 0.5816,
-   "车": 0.5816,
-   "达": 0.5688,
-   "智": 0.5688,
-   "生": 0.5688,
-   "三": 0.5557,
-   "业": 0.5557,
-   "光": 0.5557,
-   "猫": 0.5423,
-   "新": 0.5423,
-   "学": 0.5423,
-   "德": 0.5423,
-   "康": 0.5423,
-   "一": 0.5423,
-   "香": 0.5423,
-   "医": 0.5423,
-   "网": 0.5286,
-   "记": 0.5286,
-   "花": 0.5286,
-   "酒": 0.5286,
-   "利": 0.5145,
-   "长": 0.5145,
-   "人": 0.5145,
-   "店": 0.5145,
-   "漫": 0.5145,
-   "马": 0.5,
-   "点": 0.5,
-   "好": 0.5,
-   "电": 0.5,
-   "上": 0.5,
-   "堂": 0.5,
-   "王": 0.5,
-   "楼": 0.5,
-   "精": 0.5,
-   "考": 0.5,
-   "百": 0.4851,
-   "米": 0.4851,
-   "来": 0.4851,
-   "奇": 0.4851,
-   "城": 0.4851,
-   "之": 0.4851,
-   "泰": 0.4851,
-   "南": 0.4851,
-   "东": 0.4697,
-   "多": 0.4697,
-   "爱": 0.4697,
-   "快": 0.4697,
-   "同": 0.4697,
-   "力": 0.4697,
-   "子": 0.4697,
-   "工": 0.4697,
-   "语": 0.4697,
-   "剧": 0.4697,
-   "动": 0.4697,
-   "行": 0.4697,
-   "豆": 0.4537,
-   "飞": 0.4537,
-   "科": 0.4537,
-   "图": 0.4537,
-   "理": 0.4537,
-   "茶": 0.4537,
-   "春": 0.4537,
-   "福": 0.4537,
-   "龙": 0.4537,
-   "火": 0.4537,
-   "园": 0.4537,
-   "心": 0.4537,
-   "影": 0.4537,
-   "全": 0.4537,
-   "讯": 0.4372,
-   "球": 0.4372,
-   "界": 0.4372,
-   "兴": 0.4372,
-   "山": 0.4372,
-   "联": 0.4372,
-   "世": 0.4372,
-   "高": 0.4372,
-   "老": 0.4372,
-   "特": 0.4372,
-   "健": 0.4372,
-   "成": 0.4372,
-   "白": 0.4372,
-   "得": 0.4201,
-   "鱼": 0.4201,
-   "博": 0.4201,
-   "知": 0.4201,
-   "手": 0.4201,
-   "牛": 0.4201,
-   "团": 0.4201,
-   "拉": 0.4201,
-   "极": 0.4201,
-   "平": 0.4201,
-   "有": 0.4201,
-   "北": 0.4201,
-   "思": 0.4201,
-   "客": 0.4201,
-   "汇": 0.4201,
-   "瑞": 0.4201,
-   "恒": 0.4201,
-   "和": 0.4201,
-   "元": 0.4201,
-   "能": 0.4201,
-   "时": 0.4201,
-   "州": 0.4201,
-   "江": 0.4201,
-   "无": 0.4201,
-   "看": 0.4201,
-   "听": 0.4201,
-   "红": 0.4022,
-   "途": 0.4022,
-   "线": 0.4022,
-   "尔": 0.4022,
-   "西": 0.4022,
-   "贝": 0.4022,
-   "富": 0.4022,
-   "维": 0.4022,
-   "英": 0.4022,
-   "公": 0.4022,
-   "斯": 0.4022,
-   "广": 0.4022,
-   "测": 0.4022,
-   "万": 0.4022,
-   "黄": 0.4022,
-   "空": 0.4022,
-   "掌": 0.4022,
-   "读": 0.4022,
-   "阿": 0.3835,
-   "面": 0.3835,
-   "滴": 0.3835,
-   "拍": 0.3835,
-   "方": 0.3835,
-   "九": 0.3835,
-   "克": 0.3835,
-   "创": 0.3835,
-   "可": 0.3835,
-   "慧": 0.3835,
-   "实": 0.3835,
-   "神": 0.3835,
-   "斋": 0.3835,
-   "灵": 0.3835,
-   "画": 0.3835,
-   "饭": 0.3835,
-   "文": 0.3835,
-   "轻": 0.3835,
-   "度": 0.3638,
-   "程": 0.3638,
-   "荣": 0.3638,
-   "视": 0.3638,
-   "地": 0.3638,
-   "友": 0.3638,
-   "酷": 0.3638,
-   "吉": 0.3638,
-   "双": 0.3638,
-   "惠": 0.3638,
-   "源": 0.3638,
-   "林": 0.3638,
-   "活": 0.3638,
-   "股": 0.3638,
-   "宇": 0.3638,
-   "传": 0.3638,
-   "民": 0.3638,
-   "市": 0.3638,
-   "千": 0.3638,
-   "月": 0.3638,
-   "场": 0.3638,
-   "在": 0.3638,
-   "阅": 0.3638,
-   "里": 0.343,
-   "京": 0.343,
-   "租": 0.343,
-   "益": 0.343,
-   "阳": 0.343,
-   "器": 0.343,
-   "雅": 0.343,
-   "速": 0.343,
-   "昌": 0.343,
-   "永": 0.343,
-   "盛": 0.343,
-   "禾": 0.343,
-   "风": 0.343,
-   "份": 0.343,
-   "烟": 0.343,
-   "悦": 0.343,
-   "气": 0.343,
-   "钢": 0.343,
-   "水": 0.343,
-   "企": 0.343,
-   "狗": 0.343,
-   "琴": 0.343,
-   "教": 0.343,
-   "会": 0.3208,
-   "腾": 0.3208,
-   "虎": 0.3208,
-   "抖": 0.3208,
-   "帮": 0.3208,
-   "七": 0.3208,
-   "明": 0.3208,
-   "道": 0.3208,
-   "游": 0.3208,
-   "格": 0.3208,
-   "鸿": 0.3208,
-   "喜": 0.3208,
-   "居": 0.3208,
-   "到": 0.3208,
-   "麦": 0.3208,
-   "宏": 0.3208,
-   "普": 0.3208,
-   "优": 0.3208,
-   "摩": 0.3208,
-   "佳": 0.3208,
-   "航": 0.3208,
-   "农": 0.3208,
-   "轮": 0.3208,
-   "牌": 0.3208,
-   "际": 0.3208,
-   "开": 0.3208,
-   "号": 0.3208,
-   "口": 0.3208,
-   "师": 0.3208,
-   "分": 0.3208,
-   "圈": 0.3208,
-   "台": 0.3208,
-   "钱": 0.3208,
-   "果": 0.3208,
-   "岛": 0.3208,
-   "番": 0.3208,
-   "机": 0.3208,
-   "集": 0.3208,
-   "办": 0.3208,
-   "准": 0.3208,
-   "交": 0.3208,
-   "享": 0.3208,
-   "清": 0.3208,
-   "解": 0.3208,
-   "录": 0.3208,
-   "巴": 0.297,
-   "淘": 0.297,
-   "脉": 0.297,
-   "搜": 0.297,
-   "众": 0.297,
-   "货": 0.297,
-   "丰": 0.297,
-   "六": 0.297,
-   "森": 0.297,
-   "课": 0.297,
-   "的": 0.297,
-   "冰": 0.297,
-   "自": 0.297,
-   "路": 0.297,
-   "迪": 0.297,
-   "发": 0.297,
-   "石": 0.297,
-   "超": 0.297,
-   "汉": 0.297,
-   "远": 0.297,
-   "捷": 0.297,
-   "正": 0.297,
-   "门": 0.297,
-   "他": 0.297,
-   "者": 0.297,
-   "歌": 0.297,
-   "士": 0.297,
-   "我": 0.297,
-   "事": 0.297,
-   "梦": 0.297,
-   "迹": 0.297,
-   "木": 0.297,
-   "加": 0.297,
-   "味": 0.297,
-   "间": 0.297,
-   "仔": 0.297,
-   "古": 0.297,
-   "外": 0.297,
-   "祥": 0.297,
-   "凤": 0.297,
-   "聚": 0.297,
-   "原": 0.297,
-   "习": 0.297,
-   "查": 0.297,
-   "卡": 0.297,
-   "吧": 0.297,
-   "连": 0.297,
-   "喵": 0.297,
-   "主": 0.297,
-   "伴": 0.297,
-   "聊": 0.297,
-   "社": 0.297,
-   "体": 0.297,
-   "本": 0.297,
-   "练": 0.297,
-   "票": 0.297,
-   "暖": 0.297,
-   "品": 0.2712,
-   "物": 0.2712,
-   "选": 0.2712,
-   "街": 0.2712,
-   "回": 0.2712,
-   "财": 0.2712,
-   "商": 0.2712,
-   "想": 0.2712,
-   "用": 0.2712,
-   "声": 0.2712,
-   "招": 0.2712,
-   "哈": 0.2712,
-   "板": 0.2712,
-   "步": 0.2712,
-   "松": 0.2712,
-   "如": 0.2712,
-   "房": 0.2712,
-   "诚": 0.2712,
-   "芯": 0.2712,
-   "托": 0.2712,
-   "强": 0.2712,
-   "赛": 0.2712,
-   "数": 0.2712,
-   "字": 0.2712,
-   "必": 0.2712,
-   "胜": 0.2712,
-   "蓝": 0.2712,
-   "真": 0.2712,
-   "景": 0.2712,
-   "五": 0.2712,
-   "珠": 0.2712,
-   "临": 0.2712,
-   "表": 0.2712,
-   "旅": 0.2712,
-   "说": 0.2712,
-   "布": 0.2712,
-   "重": 0.2712,
-   "铃": 0.2712,
-   "问": 0.2712,
-   "伊": 0.2712,
-   "鸡": 0.2712,
-   "锅": 0.2712,
-   "亚": 0.2712,
-   "咖": 0.2712,
-   "皇": 0.2712,
-   "食": 0.2712,
-   "今": 0.2712,
-   "霸": 0.2712,
-   "笔": 0.2712,
-   "药": 0.2712,
-   "阁": 0.2712,
-   "张": 0.2712,
-   "合": 0.2712,
-   "省": 0.2712,
-   "黑": 0.2712,
-   "剪": 0.2712,
-   "秀": 0.2712,
-   "志": 0.2712,
-   "对": 0.2712,
-   "咕": 0.2712,
-   "恋": 0.2712,
-   "职": 0.2712,
-   "移": 0.2712,
-   "彩": 0.2712,
-   "相": 0.2712,
-   "常": 0.2712,
-   "遇": 0.2712,
-   "校": 0.2712,
-   "借": 0.2712,
-   "配": 0.2712,
-   "院": 0.2712,
-   "拼": 0.2425,
-   "猪": 0.2425,
-   "短": 0.2425,
-   "满": 0.2425,
-   "鸟": 0.2425,
-   "顺": 0.2425,
-   "兔": 0.2425,
-   "为": 0.2425,
-   "耀": 0.2425,
-   "纪": 0.2425,
-   "青": 0.2425,
-   "深": 0.2425,
-   "绿": 0.2425,
-   "启": 0.2425,
-   "零": 0.2425,
-   "导": 0.2425
+   "天": 0.8307,
+   "大": 0.7872,
+   "云": 0.7506,
+   "通": 0.7411,
+   "宝": 0.7316,
+   "家": 0.7121,
+   "美": 0.692,
+   "中": 0.6608,
+   "星": 0.6391,
+   "音": 0.628,
+   "华": 0.628,
+   "海": 0.628,
+   "安": 0.6167,
+   "乐": 0.6167,
+   "微": 0.5934,
+   "书": 0.5934,
+   "金": 0.5934,
+   "国": 0.5934,
+   "信": 0.5814,
+   "达": 0.5814,
+   "易": 0.5692,
+   "智": 0.5692,
+   "日": 0.5692,
+   "车": 0.5692,
+   "光": 0.5566,
+   "生": 0.5566,
+   "三": 0.5439,
+   "业": 0.5439,
+   "学": 0.5439,
+   "一": 0.5439,
+   "人": 0.5439,
+   "医": 0.5439,
+   "猫": 0.5307,
+   "新": 0.5307,
+   "德": 0.5307,
+   "康": 0.5307,
+   "香": 0.5307,
+   "酒": 0.5307,
+   "网": 0.5173,
+   "记": 0.5173,
+   "花": 0.5173,
+   "店": 0.5173,
+   "考": 0.5173,
+   "利": 0.5035,
+   "长": 0.5035,
+   "上": 0.5035,
+   "王": 0.5035,
+   "漫": 0.5035,
+   "百": 0.4893,
+   "马": 0.4893,
+   "点": 0.4893,
+   "好": 0.4893,
+   "电": 0.4893,
+   "城": 0.4893,
+   "堂": 0.4893,
+   "楼": 0.4893,
+   "精": 0.4893,
+   "米": 0.4747,
+   "来": 0.4747,
+   "奇": 0.4747,
+   "之": 0.4747,
+   "泰": 0.4747,
+   "工": 0.4747,
+   "南": 0.4747,
+   "行": 0.4747,
+   "东": 0.4596,
+   "多": 0.4596,
+   "爱": 0.4596,
+   "豆": 0.4596,
+   "快": 0.4596,
+   "飞": 0.4596,
+   "同": 0.4596,
+   "力": 0.4596,
+   "子": 0.4596,
+   "心": 0.4596,
+   "语": 0.4596,
+   "剧": 0.4596,
+   "动": 0.4596,
+   "科": 0.4441,
+   "图": 0.4441,
+   "理": 0.4441,
+   "有": 0.4441,
+   "茶": 0.4441,
+   "春": 0.4441,
+   "福": 0.4441,
+   "龙": 0.4441,
+   "火": 0.4441,
+   "园": 0.4441,
+   "影": 0.4441,
+   "全": 0.4441,
+   "鱼": 0.4279,
+   "讯": 0.4279,
+   "球": 0.4279,
+   "界": 0.4279,
+   "拉": 0.4279,
+   "兴": 0.4279,
+   "山": 0.4279,
+   "联": 0.4279,
+   "思": 0.4279,
+   "世": 0.4279,
+   "高": 0.4279,
+   "老": 0.4279,
+   "特": 0.4279,
+   "健": 0.4279,
+   "时": 0.4279,
+   "成": 0.4279,
+   "江": 0.4279,
+   "白": 0.4279,
+   "听": 0.4279,
+   "得": 0.4111,
+   "博": 0.4111,
+   "知": 0.4111,
+   "手": 0.4111,
+   "牛": 0.4111,
+   "团": 0.4111,
+   "极": 0.4111,
+   "平": 0.4111,
+   "北": 0.4111,
+   "西": 0.4111,
+   "客": 0.4111,
+   "汇": 0.4111,
+   "瑞": 0.4111,
+   "维": 0.4111,
+   "恒": 0.4111,
+   "和": 0.4111,
+   "元": 0.4111,
+   "能": 0.4111,
+   "空": 0.4111,
+   "州": 0.4111,
+   "无": 0.4111,
+   "看": 0.4111,
+   "阿": 0.3936,
+   "红": 0.3936,
+   "途": 0.3936,
+   "线": 0.3936,
+   "尔": 0.3936,
+   "方": 0.3936,
+   "贝": 0.3936,
+   "富": 0.3936,
+   "英": 0.3936,
+   "公": 0.3936,
+   "斯": 0.3936,
+   "广": 0.3936,
+   "测": 0.3936,
+   "可": 0.3936,
+   "万": 0.3936,
+   "黄": 0.3936,
+   "慧": 0.3936,
+   "掌": 0.3936,
+   "读": 0.3936,
+   "面": 0.3753,
+   "滴": 0.3753,
+   "拍": 0.3753,
+   "友": 0.3753,
+   "九": 0.3753,
+   "克": 0.3753,
+   "创": 0.3753,
+   "实": 0.3753,
+   "神": 0.3753,
+   "斋": 0.3753,
+   "灵": 0.3753,
+   "画": 0.3753,
+   "饭": 0.3753,
+   "文": 0.3753,
+   "轻": 0.3753,
+   "度": 0.356,
+   "程": 0.356,
+   "租": 0.356,
+   "荣": 0.356,
+   "视": 0.356,
+   "地": 0.356,
+   "酷": 0.356,
+   "吉": 0.356,
+   "双": 0.356,
+   "惠": 0.356,
+   "源": 0.356,
+   "林": 0.356,
+   "活": 0.356,
+   "股": 0.356,
+   "宇": 0.356,
+   "传": 0.356,
+   "民": 0.356,
+   "市": 0.356,
+   "千": 0.356,
+   "月": 0.356,
+   "场": 0.356,
+   "在": 0.356,
+   "教": 0.356,
+   "阅": 0.356,
+   "里": 0.3357,
+   "京": 0.3357,
+   "脉": 0.3357,
+   "帮": 0.3357,
+   "益": 0.3357,
+   "阳": 0.3357,
+   "器": 0.3357,
+   "雅": 0.3357,
+   "速": 0.3357,
+   "昌": 0.3357,
+   "永": 0.3357,
+   "盛": 0.3357,
+   "禾": 0.3357,
+   "航": 0.3357,
+   "风": 0.3357,
+   "份": 0.3357,
+   "烟": 0.3357,
+   "号": 0.3357,
+   "悦": 0.3357,
+   "气": 0.3357,
+   "钢": 0.3357,
+   "水": 0.3357,
+   "企": 0.3357,
+   "狗": 0.3357,
+   "机": 0.3357,
+   "琴": 0.3357,
+   "会": 0.314,
+   "腾": 0.314,
+   "虎": 0.314,
+   "抖": 0.314,
+   "七": 0.314,
+   "明": 0.314,
+   "道": 0.314,
+   "游": 0.314,
+   "格": 0.314,
+   "鸿": 0.314,
+   "喜": 0.314,
+   "居": 0.314,
+   "到": 0.314,
+   "麦": 0.314,
+   "宏": 0.314,
+   "普": 0.314,
+   "优": 0.314,
+   "摩": 0.314,
+   "佳": 0.314,
+   "农": 0.314,
+   "轮": 0.314,
+   "牌": 0.314,
+   "际": 0.314,
+   "开": 0.314,
+   "迹": 0.314,
+   "口": 0.314,
+   "师": 0.314,
+   "分": 0.314,
+   "圈": 0.314,
+   "台": 0.314,
+   "钱": 0.314,
+   "原": 0.314,
+   "果": 0.314,
+   "岛": 0.314,
+   "番": 0.314,
+   "集": 0.314,
+   "办": 0.314,
+   "准": 0.314,
+   "交": 0.314,
+   "社": 0.314,
+   "享": 0.314,
+   "清": 0.314,
+   "解": 0.314,
+   "录": 0.314,
+   "巴": 0.2907,
+   "淘": 0.2907,
+   "搜": 0.2907,
+   "众": 0.2907,
+   "货": 0.2907,
+   "丰": 0.2907,
+   "商": 0.2907,
+   "六": 0.2907,
+   "森": 0.2907,
+   "课": 0.2907,
+   "的": 0.2907,
+   "冰": 0.2907,
+   "自": 0.2907,
+   "养": 0.2907,
+   "路": 0.2907,
+   "迪": 0.2907,
+   "发": 0.2907,
+   "石": 0.2907,
+   "超": 0.2907,
+   "汉": 0.2907,
+   "远": 0.2907,
+   "捷": 0.2907,
+   "正": 0.2907,
+   "门": 0.2907,
+   "蓝": 0.2907,
+   "他": 0.2907,
+   "者": 0.2907,
+   "歌": 0.2907,
+   "士": 0.2907,
+   "我": 0.2907,
+   "事": 0.2907,
+   "梦": 0.2907,
+   "木": 0.2907,
+   "加": 0.2907,
+   "味": 0.2907,
+   "亚": 0.2907,
+   "间": 0.2907,
+   "仔": 0.2907,
+   "古": 0.2907,
+   "外": 0.2907,
+   "祥": 0.2907,
+   "凤": 0.2907,
+   "聚": 0.2907,
+   "习": 0.2907,
+   "趣": 0.2907,
+   "对": 0.2907,
+   "查": 0.2907,
+   "卡": 0.2907,
+   "吧": 0.2907,
+   "连": 0.2907,
+   "喵": 0.2907,
+   "主": 0.2907,
+   "伴": 0.2907,
+   "聊": 0.2907,
+   "驾": 0.2907,
+   "体": 0.2907,
+   "本": 0.2907,
+   "练": 0.2907,
+   "票": 0.2907,
+   "暖": 0.2907,
+   "品": 0.2654,
+   "物": 0.2654,
+   "选": 0.2654,
+   "街": 0.2654,
+   "回": 0.2654,
+   "财": 0.2654,
+   "猪": 0.2654,
+   "想": 0.2654,
+   "用": 0.2654,
+   "声": 0.2654,
+   "招": 0.2654,
+   "哈": 0.2654,
+   "苏": 0.2654,
+   "板": 0.2654,
+   "步": 0.2654,
+   "松": 0.2654,
+   "如": 0.2654,
+   "房": 0.2654,
+   "诚": 0.2654,
+   "芯": 0.2654,
+   "托": 0.2654,
+   "强": 0.2654,
+   "赛": 0.2654,
+   "数": 0.2654,
+   "字": 0.2654,
+   "必": 0.2654,
+   "胜": 0.2654,
+   "真": 0.2654,
+   "景": 0.2654,
+   "五": 0.2654,
+   "欧": 0.2654,
+   "珠": 0.2654,
+   "临": 0.2654,
+   "表": 0.2654,
+   "旅": 0.2654,
+   "屋": 0.2654,
+   "说": 0.2654,
+   "布": 0.2654,
+   "重": 0.2654,
+   "铃": 0.2654,
+   "问": 0.2654,
+   "伊": 0.2654,
+   "鸡": 0.2654,
+   "锅": 0.2654,
+   "咖": 0.2654,
+   "皇": 0.2654,
+   "食": 0.2654,
+   "今": 0.2654,
+   "环": 0.2654,
+   "霸": 0.2654,
+   "笔": 0.2654,
+   "药": 0.2654,
+   "阁": 0.2654,
+   "张": 0.2654,
+   "粉": 0.2654,
+   "合": 0.2654,
+   "省": 0.2654,
+   "丁": 0.2654,
+   "黑": 0.2654,
+   "剪": 0.2654,
+   "秀": 0.2654,
+   "盒": 0.2654,
+   "志": 0.2654,
+   "咕": 0.2654,
+   "恋": 0.2654,
+   "职": 0.2654,
+   "移": 0.2654,
+   "彩": 0.2654,
+   "相": 0.2654,
+   "单": 0.2654,
+   "常": 0.2654,
+   "玩": 0.2654,
+   "遇": 0.2654,
+   "校": 0.2654,
+   "野": 0.2654,
+   "谱": 0.2654,
+   "借": 0.2654,
+   "题": 0.2654,
+   "配": 0.2654,
+   "典": 0.2654
   },
   "w_char_pair": {
    "世界": 1.0,
@@ -20078,6 +20184,7 @@
    "医生": 0.8819,
    "酒家": 0.8165,
    "漫画": 0.8165,
+   "智慧": 0.8165,
    "在线": 0.8165,
    "掌上": 0.8165,
    "腾讯": 0.7454,
@@ -20085,7 +20192,6 @@
    "之家": 0.7454,
    "香烟": 0.7454,
    "天气": 0.7454,
-   "智慧": 0.7454,
    "租车": 0.7454,
    "英语": 0.7454,
    "剧场": 0.7454,
@@ -20113,6 +20219,7 @@
    "来音": 0.6667,
    "睡眠": 0.6667,
    "校园": 0.6667,
+   "医考": 0.6667,
    "记录": 0.6667,
    "澎程": 0.6667,
    "淘宝": 0.5774,
@@ -20168,194 +20275,193 @@
    "体重": 0.5774,
    "每日": 0.5774,
    "精选": 0.5774,
-   "医考": 0.5774,
    "丁香": 0.5774,
    "暖暖": 0.5774,
    "传奇": 0.5774,
    "黄金": 0.5774
   },
   "w_length": {
-   "4": 0.3512,
-   "2": 0.3507,
-   "3": 0.2981
+   "4": 0.3546,
+   "2": 0.347,
+   "3": 0.2983
   },
   "w_industry_char": {},
   "w_initial": {
-   "y": 0.0981,
-   "h": 0.085,
-   "z": 0.0744,
-   "x": 0.0705,
-   "s": 0.0676,
-   "j": 0.0667,
-   "d": 0.0589,
-   "l": 0.0589,
-   "m": 0.0536,
-   "w": 0.0493,
-   "t": 0.0469,
-   "b": 0.0406,
-   "q": 0.0357,
-   "c": 0.0338,
-   "f": 0.03,
-   "g": 0.0295,
-   "k": 0.028,
+   "y": 0.1002,
+   "h": 0.0842,
+   "z": 0.0747,
+   "x": 0.07,
+   "s": 0.0695,
+   "j": 0.0671,
+   "l": 0.0586,
+   "d": 0.0582,
+   "m": 0.053,
+   "w": 0.0482,
+   "t": 0.0463,
+   "b": 0.0407,
+   "q": 0.035,
+   "c": 0.0336,
+   "f": 0.0303,
+   "g": 0.0298,
+   "k": 0.0279,
    "a": 0.0203,
-   "p": 0.0179,
-   "n": 0.015,
-   "r": 0.014,
-   "e": 0.0034,
-   "o": 0.0019
+   "p": 0.0175,
+   "r": 0.0147,
+   "n": 0.0147,
+   "e": 0.0033,
+   "o": 0.0024
   },
   "w_syllable": {
-   "yi": 0.019,
-   "shi": 0.01803,
-   "ji": 0.01658,
-   "zhi": 0.01369,
-   "li": 0.01336,
-   "xiao": 0.01288,
-   "wei": 0.0124,
-   "qi": 0.0124,
-   "da": 0.01191,
-   "xin": 0.01127,
-   "yu": 0.01095,
-   "jia": 0.0103,
-   "ke": 0.00998,
-   "yuan": 0.00998,
-   "hua": 0.00966,
-   "xiang": 0.00966,
-   "xing": 0.0095,
-   "dian": 0.00918,
-   "tong": 0.00886,
-   "tian": 0.00869,
-   "bao": 0.00853,
-   "jie": 0.00853,
-   "you": 0.00853,
-   "sheng": 0.00853,
-   "cheng": 0.00821,
-   "fu": 0.00757,
-   "jian": 0.00757,
-   "jing": 0.00741,
-   "hui": 0.00725,
-   "zhong": 0.00725,
-   "yun": 0.00725,
-   "xi": 0.00708,
+   "yi": 0.01886,
+   "shi": 0.01776,
+   "ji": 0.01682,
+   "zhi": 0.01352,
+   "li": 0.01305,
+   "xiao": 0.01305,
+   "qi": 0.01258,
+   "wei": 0.01226,
+   "da": 0.01211,
+   "xin": 0.01132,
+   "yu": 0.011,
+   "jia": 0.01053,
+   "xing": 0.0099,
+   "ke": 0.0099,
+   "yuan": 0.0099,
+   "hua": 0.00943,
+   "xiang": 0.00943,
+   "tong": 0.00928,
+   "dian": 0.00928,
+   "you": 0.00896,
+   "bao": 0.00849,
+   "tian": 0.00849,
+   "jie": 0.00833,
+   "sheng": 0.00833,
+   "cheng": 0.00817,
+   "fu": 0.00786,
+   "hui": 0.00739,
+   "jian": 0.00739,
+   "jing": 0.00723,
+   "zhong": 0.00723,
+   "yun": 0.00723,
+   "xi": 0.00723,
    "yin": 0.0066,
-   "mei": 0.00644,
-   "wang": 0.00628,
-   "jin": 0.00628,
-   "de": 0.00612,
-   "ying": 0.00612,
-   "guo": 0.00612,
-   "zhang": 0.00612,
-   "tai": 0.00596,
-   "ju": 0.00596,
-   "he": 0.00596,
-   "dong": 0.0058,
-   "di": 0.0058,
-   "yue": 0.0058,
-   "shu": 0.00564,
-   "tu": 0.00564,
-   "si": 0.00564,
-   "wu": 0.00547,
-   "lian": 0.00547,
-   "jiu": 0.00547,
-   "mi": 0.00531,
-   "jiao": 0.00531,
-   "yan": 0.00515,
-   "ling": 0.00515,
-   "chang": 0.00515,
-   "guang": 0.00515,
-   "gu": 0.00499,
-   "bai": 0.00499,
-   "tang": 0.00499,
-   "ye": 0.00499,
-   "ma": 0.00483,
-   "qing": 0.00483,
-   "an": 0.00483,
-   "hai": 0.00483,
-   "dou": 0.00467,
-   "huo": 0.00467,
-   "bei": 0.00467,
-   "dao": 0.00467,
-   "zi": 0.00467,
-   "hong": 0.00451,
-   "le": 0.00451,
-   "ge": 0.00451,
-   "zhou": 0.00451,
-   "gong": 0.00451,
-   "ban": 0.00435,
-   "feng": 0.00435,
-   "hao": 0.00435,
-   "ba": 0.00419,
-   "ya": 0.00419,
-   "xian": 0.00403,
-   "bo": 0.00403,
-   "hu": 0.00403,
-   "xue": 0.00403,
-   "fei": 0.00403,
-   "lu": 0.00403,
-   "fang": 0.00403,
-   "fan": 0.00403,
-   "mao": 0.00386,
-   "man": 0.00386,
-   "shang": 0.00386,
-   "wan": 0.00386,
-   "ren": 0.00386,
-   "qian": 0.00386,
-   "zhu": 0.0037,
-   "ri": 0.0037,
-   "che": 0.0037,
-   "quan": 0.0037,
-   "er": 0.00354,
-   "shan": 0.00354,
-   "shou": 0.00338,
-   "du": 0.00338,
-   "bi": 0.00338,
-   "pai": 0.00338,
-   "san": 0.00338,
-   "yang": 0.00338,
-   "su": 0.00338,
-   "fen": 0.00338,
-   "lai": 0.00322,
-   "cha": 0.00322,
-   "kang": 0.00322,
-   "mo": 0.00306,
-   "xun": 0.00306,
-   "shen": 0.00306,
-   "ai": 0.0029,
-   "mai": 0.0029,
-   "han": 0.0029,
-   "gao": 0.0029,
-   "lao": 0.0029,
-   "heng": 0.0029,
-   "zhen": 0.0029,
-   "chuan": 0.0029,
-   "duo": 0.00274,
-   "jiang": 0.00274,
-   "long": 0.00274,
-   "kong": 0.00274,
-   "huang": 0.00274,
-   "wen": 0.00274,
-   "lou": 0.00274,
-   "zai": 0.00274,
-   "ting": 0.00274,
-   "kao": 0.00274,
-   "pin": 0.00258,
-   "kuai": 0.00258,
-   "cai": 0.00258,
-   "bu": 0.00258,
-   "rui": 0.00258,
-   "chun": 0.00258,
-   "lin": 0.00258,
-   "nan": 0.00258,
-   "guan": 0.00258,
-   "miao": 0.00258,
-   "pu": 0.00242,
-   "qiu": 0.00242,
-   "mian": 0.00242,
-   "rong": 0.00242,
-   "yao": 0.00242,
-   "lv": 0.00242,
-   "gou": 0.00242
+   "wang": 0.00629,
+   "mei": 0.00629,
+   "jin": 0.00629,
+   "de": 0.00597,
+   "ying": 0.00597,
+   "guo": 0.00597,
+   "he": 0.00597,
+   "zhang": 0.00597,
+   "si": 0.00582,
+   "tai": 0.00582,
+   "ju": 0.00582,
+   "yue": 0.00582,
+   "dong": 0.00566,
+   "di": 0.00566,
+   "wu": 0.0055,
+   "shu": 0.0055,
+   "tu": 0.0055,
+   "jiu": 0.0055,
+   "lian": 0.00535,
+   "jiao": 0.00535,
+   "yan": 0.00519,
+   "mi": 0.00519,
+   "guang": 0.00519,
+   "bai": 0.00503,
+   "an": 0.00503,
+   "ling": 0.00503,
+   "ye": 0.00503,
+   "chang": 0.00503,
+   "gu": 0.00487,
+   "le": 0.00487,
+   "tang": 0.00487,
+   "dou": 0.00472,
+   "ma": 0.00472,
+   "qing": 0.00472,
+   "hai": 0.00472,
+   "gong": 0.00472,
+   "huo": 0.00456,
+   "bei": 0.00456,
+   "dao": 0.00456,
+   "zi": 0.00456,
+   "hong": 0.0044,
+   "hao": 0.0044,
+   "ge": 0.0044,
+   "zhou": 0.0044,
+   "ban": 0.00424,
+   "feng": 0.00424,
+   "ya": 0.00424,
+   "ren": 0.00424,
+   "ba": 0.00409,
+   "xue": 0.00409,
+   "fei": 0.00409,
+   "shang": 0.00409,
+   "fang": 0.00409,
+   "xian": 0.00393,
+   "bo": 0.00393,
+   "hu": 0.00393,
+   "wan": 0.00393,
+   "lu": 0.00393,
+   "fan": 0.00393,
+   "mao": 0.00377,
+   "zhu": 0.00377,
+   "man": 0.00377,
+   "qian": 0.00377,
+   "yang": 0.00362,
+   "ri": 0.00362,
+   "che": 0.00362,
+   "quan": 0.00362,
+   "shou": 0.00346,
+   "er": 0.00346,
+   "shan": 0.00346,
+   "su": 0.00346,
+   "fen": 0.00346,
+   "du": 0.0033,
+   "bi": 0.0033,
+   "pai": 0.0033,
+   "san": 0.0033,
+   "mai": 0.00314,
+   "lai": 0.00314,
+   "shen": 0.00314,
+   "cha": 0.00314,
+   "kang": 0.00314,
+   "mo": 0.00299,
+   "xun": 0.00299,
+   "jiang": 0.00299,
+   "kao": 0.00299,
+   "ai": 0.00283,
+   "han": 0.00283,
+   "zhao": 0.00283,
+   "gao": 0.00283,
+   "lao": 0.00283,
+   "bu": 0.00283,
+   "heng": 0.00283,
+   "zhen": 0.00283,
+   "chuan": 0.00283,
+   "kong": 0.00283,
+   "huang": 0.00283,
+   "ting": 0.00283,
+   "duo": 0.00267,
+   "long": 0.00267,
+   "wen": 0.00267,
+   "lou": 0.00267,
+   "zai": 0.00267,
+   "pin": 0.00252,
+   "pu": 0.00252,
+   "kuai": 0.00252,
+   "cai": 0.00252,
+   "la": 0.00252,
+   "rong": 0.00252,
+   "yao": 0.00252,
+   "lv": 0.00252,
+   "rui": 0.00252,
+   "chun": 0.00252,
+   "lin": 0.00252,
+   "nan": 0.00252,
+   "lan": 0.00252,
+   "guan": 0.00252,
+   "miao": 0.00252
   },
   "w_pinyin_style": {
    "creative": 0.6237,
@@ -20385,603 +20491,603 @@
   "morpheme_bank": {
    "天": {
     "count": 49,
-    "freq": 0.0237,
+    "freq": 0.0232,
     "head_ratio": 0.875
    },
    "云": {
+    "count": 40,
+    "freq": 0.0189,
+    "head_ratio": 0.364
+   },
+   "通": {
     "count": 39,
-    "freq": 0.0188,
-    "head_ratio": 0.344
+    "freq": 0.0184,
+    "head_ratio": 0.185
    },
    "宝": {
     "count": 38,
-    "freq": 0.0184,
+    "freq": 0.018,
     "head_ratio": 0.12
-   },
-   "通": {
-    "count": 35,
-    "freq": 0.0169,
-    "head_ratio": 0.174
    },
    "美": {
     "count": 34,
-    "freq": 0.0164,
+    "freq": 0.0161,
     "head_ratio": 0.818
+   },
+   "星": {
+    "count": 29,
+    "freq": 0.0137,
+    "head_ratio": 0.714
+   },
+   "音": {
+    "count": 28,
+    "freq": 0.0132,
+    "head_ratio": 0.5
    },
    "海": {
     "count": 28,
-    "freq": 0.0135,
+    "freq": 0.0132,
     "head_ratio": 0.917
    },
-   "音": {
-    "count": 27,
-    "freq": 0.013,
-    "head_ratio": 0.5
-   },
-   "星": {
-    "count": 27,
-    "freq": 0.013,
-    "head_ratio": 0.714
-   },
    "安": {
-    "count": 26,
-    "freq": 0.0126,
+    "count": 27,
+    "freq": 0.0128,
     "head_ratio": 0.722
+   },
+   "乐": {
+    "count": 27,
+    "freq": 0.0128,
+    "head_ratio": 0.5
    },
    "微": {
     "count": 25,
-    "freq": 0.0121,
+    "freq": 0.0118,
     "head_ratio": 0.818
    },
    "书": {
     "count": 25,
-    "freq": 0.0121,
+    "freq": 0.0118,
     "head_ratio": 0.357
    },
-   "乐": {
-    "count": 25,
-    "freq": 0.0121,
-    "head_ratio": 0.471
-   },
    "信": {
-    "count": 23,
-    "freq": 0.0111,
-    "head_ratio": 0.2
+    "count": 24,
+    "freq": 0.0113,
+    "head_ratio": 0.188
+   },
+   "达": {
+    "count": 24,
+    "freq": 0.0113,
+    "head_ratio": 0.067
    },
    "易": {
     "count": 23,
-    "freq": 0.0111,
+    "freq": 0.0109,
     "head_ratio": 0.857
+   },
+   "智": {
+    "count": 23,
+    "freq": 0.0109,
+    "head_ratio": 1.0
    },
    "日": {
     "count": 23,
-    "freq": 0.0111,
+    "freq": 0.0109,
     "head_ratio": 0.625
    },
-   "达": {
+   "光": {
     "count": 22,
-    "freq": 0.0106,
-    "head_ratio": 0.067
-   },
-   "智": {
-    "count": 22,
-    "freq": 0.0106,
-    "head_ratio": 1.0
+    "freq": 0.0104,
+    "head_ratio": 0.417
    },
    "生": {
     "count": 22,
-    "freq": 0.0106,
+    "freq": 0.0104,
     "head_ratio": 0.0
    },
    "三": {
     "count": 21,
-    "freq": 0.0101,
+    "freq": 0.0099,
     "head_ratio": 1.0
    },
    "业": {
     "count": 21,
-    "freq": 0.0101,
+    "freq": 0.0099,
     "head_ratio": 0.0
    },
-   "光": {
+   "一": {
     "count": 21,
-    "freq": 0.0101,
+    "freq": 0.0099,
+    "head_ratio": 0.929
+   },
+   "人": {
+    "count": 21,
+    "freq": 0.0099,
     "head_ratio": 0.455
    },
    "猫": {
     "count": 20,
-    "freq": 0.0097,
+    "freq": 0.0095,
     "head_ratio": 0.231
    },
    "新": {
     "count": 20,
-    "freq": 0.0097,
+    "freq": 0.0095,
     "head_ratio": 0.944
    },
    "德": {
     "count": 20,
-    "freq": 0.0097,
+    "freq": 0.0095,
     "head_ratio": 0.75
    },
    "康": {
     "count": 20,
-    "freq": 0.0097,
+    "freq": 0.0095,
     "head_ratio": 0.667
-   },
-   "一": {
-    "count": 20,
-    "freq": 0.0097,
-    "head_ratio": 0.923
    },
    "香": {
     "count": 20,
-    "freq": 0.0097,
+    "freq": 0.0095,
     "head_ratio": 0.5
    },
    "网": {
     "count": 19,
-    "freq": 0.0092,
+    "freq": 0.009,
     "head_ratio": 0.438
    },
    "记": {
     "count": 19,
-    "freq": 0.0092,
+    "freq": 0.009,
     "head_ratio": 0.071
    },
    "花": {
     "count": 19,
-    "freq": 0.0092,
+    "freq": 0.009,
     "head_ratio": 0.308
+   },
+   "考": {
+    "count": 19,
+    "freq": 0.009,
+    "head_ratio": 0.2
    },
    "利": {
     "count": 18,
-    "freq": 0.0087,
+    "freq": 0.0085,
     "head_ratio": 0.273
    },
    "长": {
     "count": 18,
-    "freq": 0.0087,
+    "freq": 0.0085,
     "head_ratio": 0.846
    },
-   "人": {
+   "王": {
     "count": 18,
-    "freq": 0.0087,
-    "head_ratio": 0.444
+    "freq": 0.0085,
+    "head_ratio": 0.692
    },
    "漫": {
     "count": 18,
-    "freq": 0.0087,
+    "freq": 0.0085,
     "head_ratio": 0.778
+   },
+   "百": {
+    "count": 17,
+    "freq": 0.008,
+    "head_ratio": 0.923
    },
    "马": {
     "count": 17,
-    "freq": 0.0082,
+    "freq": 0.008,
     "head_ratio": 0.778
    },
    "点": {
     "count": 17,
-    "freq": 0.0082,
+    "freq": 0.008,
     "head_ratio": 0.4
    },
    "好": {
     "count": 17,
-    "freq": 0.0082,
+    "freq": 0.008,
     "head_ratio": 0.929
+   },
+   "城": {
+    "count": 17,
+    "freq": 0.008,
+    "head_ratio": 0.2
    },
    "堂": {
     "count": 17,
-    "freq": 0.0082,
+    "freq": 0.008,
     "head_ratio": 0.0
-   },
-   "王": {
-    "count": 17,
-    "freq": 0.0082,
-    "head_ratio": 0.692
    },
    "楼": {
     "count": 17,
-    "freq": 0.0082,
+    "freq": 0.008,
     "head_ratio": 0.059
    },
    "精": {
     "count": 17,
-    "freq": 0.0082,
+    "freq": 0.008,
     "head_ratio": 0.667
-   },
-   "考": {
-    "count": 17,
-    "freq": 0.0082,
-    "head_ratio": 0.222
-   },
-   "百": {
-    "count": 16,
-    "freq": 0.0077,
-    "head_ratio": 0.917
    },
    "米": {
     "count": 16,
-    "freq": 0.0077,
+    "freq": 0.0076,
     "head_ratio": 0.583
    },
    "来": {
     "count": 16,
-    "freq": 0.0077,
+    "freq": 0.0076,
     "head_ratio": 0.417
    },
    "奇": {
     "count": 16,
-    "freq": 0.0077,
+    "freq": 0.0076,
     "head_ratio": 0.545
-   },
-   "城": {
-    "count": 16,
-    "freq": 0.0077,
-    "head_ratio": 0.222
    },
    "泰": {
     "count": 16,
-    "freq": 0.0077,
+    "freq": 0.0076,
     "head_ratio": 0.455
+   },
+   "工": {
+    "count": 16,
+    "freq": 0.0076,
+    "head_ratio": 0.429
    },
    "南": {
     "count": 16,
-    "freq": 0.0077,
+    "freq": 0.0076,
     "head_ratio": 0.769
    },
    "东": {
     "count": 15,
-    "freq": 0.0072,
+    "freq": 0.0071,
     "head_ratio": 0.818
    },
    "爱": {
     "count": 15,
-    "freq": 0.0072,
+    "freq": 0.0071,
     "head_ratio": 1.0
+   },
+   "豆": {
+    "count": 15,
+    "freq": 0.0071,
+    "head_ratio": 0.556
    },
    "快": {
     "count": 15,
-    "freq": 0.0072,
+    "freq": 0.0071,
     "head_ratio": 1.0
+   },
+   "飞": {
+    "count": 15,
+    "freq": 0.0071,
+    "head_ratio": 0.769
    },
    "同": {
     "count": 15,
-    "freq": 0.0072,
+    "freq": 0.0071,
     "head_ratio": 1.0
    },
    "力": {
     "count": 15,
-    "freq": 0.0072,
+    "freq": 0.0071,
     "head_ratio": 0.125
    },
    "子": {
     "count": 15,
-    "freq": 0.0072,
+    "freq": 0.0071,
     "head_ratio": 0.167
    },
-   "工": {
+   "心": {
     "count": 15,
-    "freq": 0.0072,
-    "head_ratio": 0.429
+    "freq": 0.0071,
+    "head_ratio": 0.444
    },
    "语": {
     "count": 15,
-    "freq": 0.0072,
+    "freq": 0.0071,
     "head_ratio": 0.091
    },
    "剧": {
     "count": 15,
-    "freq": 0.0072,
+    "freq": 0.0071,
     "head_ratio": 0.111
    },
    "动": {
     "count": 15,
-    "freq": 0.0072,
+    "freq": 0.0071,
     "head_ratio": 0.333
-   },
-   "豆": {
-    "count": 14,
-    "freq": 0.0068,
-    "head_ratio": 0.625
-   },
-   "飞": {
-    "count": 14,
-    "freq": 0.0068,
-    "head_ratio": 0.75
    },
    "图": {
     "count": 14,
-    "freq": 0.0068,
+    "freq": 0.0066,
     "head_ratio": 0.111
    },
    "理": {
     "count": 14,
-    "freq": 0.0068,
+    "freq": 0.0066,
     "head_ratio": 0.333
+   },
+   "有": {
+    "count": 14,
+    "freq": 0.0066,
+    "head_ratio": 1.0
    },
    "春": {
     "count": 14,
-    "freq": 0.0068,
+    "freq": 0.0066,
     "head_ratio": 0.25
    },
    "福": {
     "count": 14,
-    "freq": 0.0068,
+    "freq": 0.0066,
     "head_ratio": 0.538
    },
    "龙": {
     "count": 14,
-    "freq": 0.0068,
+    "freq": 0.0066,
     "head_ratio": 0.556
    },
    "火": {
     "count": 14,
-    "freq": 0.0068,
+    "freq": 0.0066,
     "head_ratio": 1.0
    },
    "园": {
     "count": 14,
-    "freq": 0.0068,
+    "freq": 0.0066,
     "head_ratio": 0.0
-   },
-   "心": {
-    "count": 14,
-    "freq": 0.0068,
-    "head_ratio": 0.444
    },
    "影": {
     "count": 14,
-    "freq": 0.0068,
+    "freq": 0.0066,
     "head_ratio": 0.333
    },
    "全": {
     "count": 14,
-    "freq": 0.0068,
+    "freq": 0.0066,
     "head_ratio": 0.786
+   },
+   "鱼": {
+    "count": 13,
+    "freq": 0.0061,
+    "head_ratio": 0.25
    },
    "讯": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.333
    },
    "球": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.0
    },
    "界": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.1
+   },
+   "拉": {
+    "count": 13,
+    "freq": 0.0061,
+    "head_ratio": 0.429
    },
    "兴": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.222
    },
    "山": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.286
    },
    "联": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
+    "head_ratio": 0.556
+   },
+   "思": {
+    "count": 13,
+    "freq": 0.0061,
     "head_ratio": 0.556
    },
    "世": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.8
    },
    "高": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.556
    },
    "特": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.1
    },
    "健": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.923
+   },
+   "时": {
+    "count": 13,
+    "freq": 0.0061,
+    "head_ratio": 0.6
    },
    "成": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.857
+   },
+   "江": {
+    "count": 13,
+    "freq": 0.0061,
+    "head_ratio": 1.0
    },
    "白": {
     "count": 13,
-    "freq": 0.0063,
+    "freq": 0.0061,
     "head_ratio": 0.5
+   },
+   "听": {
+    "count": 13,
+    "freq": 0.0061,
+    "head_ratio": 0.143
    },
    "得": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.778
-   },
-   "鱼": {
-    "count": 12,
-    "freq": 0.0058,
-    "head_ratio": 0.286
    },
    "博": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.571
    },
    "知": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 1.0
    },
    "手": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.286
    },
    "牛": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.4
-   },
-   "拉": {
-    "count": 12,
-    "freq": 0.0058,
-    "head_ratio": 0.429
    },
    "极": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 1.0
    },
    "平": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.833
-   },
-   "有": {
-    "count": 12,
-    "freq": 0.0058,
-    "head_ratio": 1.0
    },
    "北": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 1.0
    },
-   "思": {
+   "西": {
     "count": 12,
-    "freq": 0.0058,
-    "head_ratio": 0.5
+    "freq": 0.0057,
+    "head_ratio": 0.833
    },
    "客": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.0
    },
    "汇": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.3
    },
    "瑞": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
+    "head_ratio": 0.714
+   },
+   "维": {
+    "count": 12,
+    "freq": 0.0057,
     "head_ratio": 0.714
    },
    "恒": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 1.0
    },
    "元": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.6
    },
    "能": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.333
    },
-   "时": {
+   "空": {
     "count": 12,
-    "freq": 0.0058,
-    "head_ratio": 0.5
+    "freq": 0.0057,
+    "head_ratio": 0.0
    },
    "州": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.0
-   },
-   "江": {
-    "count": 12,
-    "freq": 0.0058,
-    "head_ratio": 1.0
    },
    "无": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 1.0
    },
    "看": {
     "count": 12,
-    "freq": 0.0058,
+    "freq": 0.0057,
     "head_ratio": 0.333
    },
-   "听": {
-    "count": 12,
-    "freq": 0.0058,
-    "head_ratio": 0.167
+   "阿": {
+    "count": 11,
+    "freq": 0.0052,
+    "head_ratio": 1.0
    },
    "红": {
     "count": 11,
-    "freq": 0.0053,
+    "freq": 0.0052,
     "head_ratio": 0.9
    },
    "途": {
     "count": 11,
-    "freq": 0.0053,
+    "freq": 0.0052,
     "head_ratio": 0.5
    },
    "尔": {
     "count": 11,
-    "freq": 0.0053,
+    "freq": 0.0052,
     "head_ratio": 0.0
    },
-   "西": {
+   "方": {
     "count": 11,
-    "freq": 0.0053,
-    "head_ratio": 0.833
+    "freq": 0.0052,
+    "head_ratio": 0.5
    },
    "贝": {
     "count": 11,
-    "freq": 0.0053,
+    "freq": 0.0052,
     "head_ratio": 0.5
    },
    "富": {
     "count": 11,
-    "freq": 0.0053,
-    "head_ratio": 0.714
-   },
-   "维": {
-    "count": 11,
-    "freq": 0.0053,
+    "freq": 0.0052,
     "head_ratio": 0.714
    },
    "英": {
     "count": 11,
-    "freq": 0.0053,
+    "freq": 0.0052,
     "head_ratio": 0.5
    },
    "斯": {
     "count": 11,
-    "freq": 0.0053,
+    "freq": 0.0052,
     "head_ratio": 0.0
    },
    "广": {
     "count": 11,
-    "freq": 0.0053,
+    "freq": 0.0052,
     "head_ratio": 1.0
-   },
-   "测": {
-    "count": 11,
-    "freq": 0.0053,
-    "head_ratio": 0.571
-   },
-   "万": {
-    "count": 11,
-    "freq": 0.0053,
-    "head_ratio": 1.0
-   },
-   "黄": {
-    "count": 11,
-    "freq": 0.0053,
-    "head_ratio": 0.9
    }
   },
   "bigram_bank": {
@@ -20995,11 +21101,15 @@
    },
    "健康": {
     "count": 8,
-    "freq": 0.0039
+    "freq": 0.0038
    },
    "漫画": {
     "count": 6,
-    "freq": 0.0029
+    "freq": 0.0028
+   },
+   "智慧": {
+    "count": 6,
+    "freq": 0.0028
    },
    "腾讯": {
     "count": 5,
@@ -21010,10 +21120,6 @@
     "freq": 0.0024
    },
    "天气": {
-    "count": 5,
-    "freq": 0.0024
-   },
-   "智慧": {
     "count": 5,
     "freq": 0.0024
    },
@@ -21291,60 +21397,60 @@
    },
    "微博": {
     "count": 2,
-    "freq": 0.001
+    "freq": 0.0009
    },
    "豆瓣": {
     "count": 2,
-    "freq": 0.001
+    "freq": 0.0009
+   },
+   "脉脉": {
+    "count": 2,
+    "freq": 0.0009
    },
    "快手": {
     "count": 2,
-    "freq": 0.001
-   },
-   "哔哩": {
-    "count": 2,
-    "freq": 0.001
+    "freq": 0.0009
    }
   },
   "imagery_dist": {
-   "sample_size": 2070,
+   "sample_size": 2115,
    "by_class": {
-    "情感品质": 0.1652,
-    "自然": 0.0981,
-    "器物": 0.0894,
-    "方位": 0.0874,
-    "数字": 0.0599,
-    "动物": 0.0522,
-    "颜色": 0.0415,
-    "植物": 0.0406,
-    "人物": 0.0348
+    "情感品质": 0.1636,
+    "自然": 0.0988,
+    "器物": 0.0889,
+    "方位": 0.0875,
+    "数字": 0.06,
+    "动物": 0.0515,
+    "颜色": 0.0416,
+    "植物": 0.0397,
+    "人物": 0.0345
    },
    "by_class_count": {
-    "情感品质": 342,
-    "自然": 203,
-    "器物": 185,
-    "方位": 181,
-    "数字": 124,
-    "动物": 108,
-    "颜色": 86,
+    "情感品质": 346,
+    "自然": 209,
+    "器物": 188,
+    "方位": 185,
+    "数字": 127,
+    "动物": 109,
+    "颜色": 88,
     "植物": 84,
-    "人物": 72
+    "人物": 73
    },
    "top_pairs": {
     "方位+情感品质": 22,
-    "方位+自然": 19,
+    "方位+自然": 22,
     "自然+情感品质": 18,
-    "颜色+自然": 15,
+    "颜色+自然": 16,
     "方位+器物": 13,
+    "动物+情感品质": 12,
     "动物+自然": 11,
-    "动物+情感品质": 11,
     "器物+情感品质": 11,
     "植物+情感品质": 10,
     "器物+自然": 10
    },
    "note": "一个名字可命中多个意象，by_class 各项之和不等于 1；按品牌名条数计"
   },
-  "lexicon_sample_size": 2070
+  "lexicon_sample_size": 2115
  },
  "provenance": {
   "sources": {
@@ -21354,27 +21460,25 @@
    },
    "eastmoney_ipo": {
     "count": 353,
-    "seconds": 1.7
+    "seconds": 1.6
    },
    "cninfo_all_a": {
     "count": 6190,
-    "seconds": 0.8
+    "seconds": 0.9
    },
    "itunes_apps": {
-    "count": 915,
-    "seconds": 27.9
+    "count": 905,
+    "seconds": 24.4
    },
    "wiki_zh_brand": {
-    "count": 295,
-    "seconds": 644.1
+    "error": "wiki 连续 3 个分类失败（疑似限流），放弃该源: GET failed after 2 tries: https://zh.wikipedia.org/w/api.php :: HTTP 429 rate-limited"
    }
   },
   "raw_snapshots": {
-   "seed": "/Users/mac/workspace/active/NameYouLike/python/naming-pipeline/data/raw/seed_20261123_040001.jsonl",
-   "eastmoney_ipo": "/Users/mac/workspace/active/NameYouLike/python/naming-pipeline/data/raw/eastmoney_ipo_20261123_040002.jsonl",
-   "cninfo_all_a": "/Users/mac/workspace/active/NameYouLike/python/naming-pipeline/data/raw/cninfo_all_a_20261123_040003.jsonl",
-   "itunes_apps": "/Users/mac/workspace/active/NameYouLike/python/naming-pipeline/data/raw/itunes_apps_20261123_040031.jsonl",
-   "wiki_zh_brand": "/Users/mac/workspace/active/NameYouLike/python/naming-pipeline/data/raw/wiki_zh_brand_20261123_041115.jsonl"
+   "seed": "/Users/mac/workspace/active/NameYouLike/python/naming-pipeline/data/raw/seed_20261130_040001.jsonl",
+   "eastmoney_ipo": "/Users/mac/workspace/active/NameYouLike/python/naming-pipeline/data/raw/eastmoney_ipo_20261130_040002.jsonl",
+   "cninfo_all_a": "/Users/mac/workspace/active/NameYouLike/python/naming-pipeline/data/raw/cninfo_all_a_20261130_040003.jsonl",
+   "itunes_apps": "/Users/mac/workspace/active/NameYouLike/python/naming-pipeline/data/raw/itunes_apps_20261130_040027.jsonl"
   },
   "f10": {
    "f10_enriched": 300,
@@ -21383,9 +21487,11 @@
   "offline_mode": false
  },
  "quality": {
-  "new_records": 16,
-  "duplicates_skipped": 7886,
-  "corpus_before": 8030,
-  "failures": []
+  "new_records": 9,
+  "duplicates_skipped": 7588,
+  "corpus_before": 8091,
+  "failures": [
+   "wiki_zh_brand: wiki 连续 3 个分类失败（疑似限流），放弃该源: GET failed after 2 tries: https://zh.wikipedia.org/w/api.php :: HTTP 429 rate-limited"
+  ]
  }
 }

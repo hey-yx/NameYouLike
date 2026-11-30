@@ -8044,3 +8044,57 @@
 {"record_id": "fd272570ba52002a", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "熊猫拉伸：久坐提醒、肩颈放松与每日跟练", "name_clean": "熊猫拉伸"}
 {"record_id": "348a6586fbe0a232", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "夜航票夹", "name_clean": "夜航票夹"}
 {"record_id": "628cdffebe3a9928", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "升学e网通", "name_clean": "升学"}
+{"record_id": "4a50d26067ec798d", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "ST节能", "name_clean": "节能", "secucode": "000820"}
+{"record_id": "1c77f617866f0efc", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "ST欢瑞", "name_clean": "欢瑞", "secucode": "000892"}
+{"record_id": "0fa3a016b22b7fdf", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "天圣制药", "name_clean": "天圣制药", "secucode": "002872"}
+{"record_id": "aae3bb9333dab8e2", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "华图科技", "name_clean": "华图科技", "secucode": "300492"}
+{"record_id": "59d3328a408b2052", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "ST启设", "name_clean": "启设", "secucode": "300500"}
+{"record_id": "4ba596bfb7108101", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "ST大烨", "name_clean": "大烨", "secucode": "300670"}
+{"record_id": "9ab5ffd322c4e93c", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "国投电子", "name_clean": "国投电子", "secucode": "600962"}
+{"record_id": "f29469bcdc4ddca9", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "东尼电子", "name_clean": "东尼电子", "secucode": "603595"}
+{"record_id": "164d1e5e55281f2e", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "小豆 - 豆包旗下 AI 个人助理", "name_clean": "小豆"}
+{"record_id": "a369de3f08ce6264", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "蓝色星原：旅谣", "name_clean": "蓝色星原"}
+{"record_id": "95b392283910ab12", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "饥困荒野", "name_clean": "饥困荒野"}
+{"record_id": "af31e42a24eb53dc", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "乐乐捕鱼-经典高爆真人打鱼游戏", "name_clean": "乐乐捕鱼"}
+{"record_id": "5704d35c0f712893", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "融金通-融通金价", "name_clean": "融金通"}
+{"record_id": "4642d8b033abef51", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "帮忙趣", "name_clean": "帮忙趣"}
+{"record_id": "dabba0cc70f73d8b", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "冲粉啦 - 专业雪场天气预报", "name_clean": "冲粉啦"}
+{"record_id": "730328271841d0d9", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "思维盒ּּּּ子ּ", "name_clean": "思维盒"}
+{"record_id": "815b34300c961658", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "窑工逆研", "name_clean": "窑工逆研"}
+{"record_id": "de580d96e1446b41", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "百达星系", "name_clean": "百达星系"}
+{"record_id": "0df57aca41c20416", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "飞猪酒店商家", "name_clean": "飞猪酒店"}
+{"record_id": "b549f98a19b5ba31", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "随申行", "name_clean": "随申行"}
+{"record_id": "cc1a5021d4f8b497", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "驾照考典-2026考驾照驾校考试题库题典", "name_clean": "驾照考典"}
+{"record_id": "abf7a51d6f51cd6b", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "粤商通-营商通", "name_clean": "粤商通"}
+{"record_id": "4a5c4e5729ed1c9c", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "社保通-湘税社保·指南", "name_clean": "社保通"}
+{"record_id": "90ffa2158f0da6e5", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "玉虚宫-超靠谱的八字解读APP", "name_clean": "玉虚宫"}
+{"record_id": "349954c669ae75c8", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "浮光翻译 - 视频直播实时翻译·悬浮字幕", "name_clean": "浮光"}
+{"record_id": "402070a42988cb6d", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "脉脉心率", "name_clean": "脉脉心率"}
+{"record_id": "f59ac86645f5c9d6", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "挥杆有谱", "name_clean": "挥杆有谱"}
+{"record_id": "b2baa2e1c6b3a07a", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "改改小屋", "name_clean": "改改小屋"}
+{"record_id": "3d5cf13114a4a1ad", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "航空补丁", "name_clean": "航空补丁"}
+{"record_id": "c03f40cbaac2b440", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "友趣安驾", "name_clean": "友趣安驾"}
+{"record_id": "a7ff43c89ca41053", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "租号玩-租游戏设备玩家平台", "name_clean": "租号玩"}
+{"record_id": "80406840e20dd296", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "一起当家", "name_clean": "一起当家"}
+{"record_id": "acb66ef7f59ace61", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "泳池助手-Limeshore", "name_clean": "泳池"}
+{"record_id": "d09fee6eb3315d95", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "阿那亚", "name_clean": "阿那亚"}
+{"record_id": "0834b75f0c1387c1", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "早起了么-UpYet-PushClock-起床任务闹钟", "name_clean": "早起了么"}
+{"record_id": "37537acbf7675046", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "养基助手-基金估值的AI养基神器", "name_clean": "养基"}
+{"record_id": "ebe5834488c6b474", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "通达信", "name_clean": "通达信"}
+{"record_id": "707b09f3c2f542d6", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "对决王城-高爆攻速超变霸业", "name_clean": "对决王城"}
+{"record_id": "67657c65cf4d5f32", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "小兵学棋", "name_clean": "小兵学棋"}
+{"record_id": "d2110385b2d69418", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "轨形", "name_clean": "轨形"}
+{"record_id": "4a4a51d01935e56c", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "云中苏大", "name_clean": "云中苏大"}
+{"record_id": "fd024e45366eb401", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "欧拉讲题", "name_clean": "欧拉讲题"}
+{"record_id": "6699ade378cf7efa", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "江西智慧教育", "name_clean": "江西智慧"}
+{"record_id": "3580e1f30efacab9", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "上岸熊-教师资格证笔试面试备考工具", "name_clean": "上岸熊"}
+{"record_id": "4481cdd59c12ec64", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "昭昭医考-全方位专业医学考试学习平台", "name_clean": "昭昭医考"}
+{"record_id": "f5e3dde4570041c9", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "青海春天", "name_clean": "青海春天", "secucode": "600381"}
+{"record_id": "68d39ca55797ef02", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "人人片单", "name_clean": "人人片单"}
+{"record_id": "0454d0ed7c98ded0", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "时序环：24小时节律轨道", "name_clean": "时序环"}
+{"record_id": "8bc7cf46ece15ea1", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "私人浏览器 - 私人私密浏览器", "name_clean": "私人"}
+{"record_id": "7635f81869972530", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "收音机-FM全球广播电台-Radioo", "name_clean": "收音机"}
+{"record_id": "682c0b114a95570f", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "最右", "name_clean": "最右"}
+{"record_id": "574fbba3d45f6ccf", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "养教有方", "name_clean": "养教有方"}
+{"record_id": "3757c03ab85569e3", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "迹听", "name_clean": "迹听"}
+{"record_id": "6d5e116405ef1a79", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "可孚孚探", "name_clean": "可孚孚探"}
