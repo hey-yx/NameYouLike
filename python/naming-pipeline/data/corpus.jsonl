@@ -8098,3 +8098,15 @@
 {"record_id": "574fbba3d45f6ccf", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "养教有方", "name_clean": "养教有方"}
 {"record_id": "3757c03ab85569e3", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "迹听", "name_clean": "迹听"}
 {"record_id": "6d5e116405ef1a79", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "可孚孚探", "name_clean": "可孚孚探"}
+{"record_id": "3a262dc1e30b0510", "source": "eastmoney_ipo", "source_priority": 3, "kind": "new_enterprise", "name_raw": "邦泽创科", "name_clean": "邦泽创科", "secucode": "920113.BJ", "industry": "休闲、生活及专业服务", "industry_raw": "休闲、生活及专业服务-专业服务-其他专业服务", "apply_date": "2026-12-02", "listing_date": null, "market": "北交所", "company_full_name": "广东邦泽创科电器股份有限公司", "trade_name": "邦泽创科电器", "region": "广东", "clean_ops": ["strip_org:股份有限公司", "strip_region:广东"], "domain": "www.bonsen.cn", "f10": true}
+{"record_id": "04d7acb7bd8e4bd4", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "潮新闻—潮闻天下", "name_clean": "潮新闻"}
+{"record_id": "8da031aeabdf1a50", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "开盘啦-选股炒股，股票龙虎榜", "name_clean": "开盘啦"}
+{"record_id": "a78ff4bacf48a4e0", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "时时守护", "name_clean": "时时守护"}
+{"record_id": "74e1f1a1fa128446", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "亿连骑行", "name_clean": "亿连骑行"}
+{"record_id": "14c9f6b2c1ab790a", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "灵动音乐：AI音乐创作官方版&歌曲制作，写歌作曲编曲歌词软件", "name_clean": "灵动"}
+{"record_id": "2bb115c76b77b506", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "走路乐赚", "name_clean": "走路乐赚"}
+{"record_id": "a9550fb54575ed5a", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "高能剧场", "name_clean": "高能剧场"}
+{"record_id": "1e0e54f8bb864e4f", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "玄黄霸业-六职业高攻速散人", "name_clean": "玄黄霸业"}
+{"record_id": "a03bb8b1519f1150", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "上岸村", "name_clean": "上岸村"}
+{"record_id": "db1afccf9823200b", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "易刷题", "name_clean": "易刷题"}
+{"record_id": "6482f6db3d41f946", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "国资e学", "name_clean": "国资"}
