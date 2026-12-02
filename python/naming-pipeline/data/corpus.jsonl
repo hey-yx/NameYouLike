@@ -8110,3 +8110,19 @@
 {"record_id": "a03bb8b1519f1150", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "上岸村", "name_clean": "上岸村"}
 {"record_id": "db1afccf9823200b", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "易刷题", "name_clean": "易刷题"}
 {"record_id": "6482f6db3d41f946", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "国资e学", "name_clean": "国资"}
+{"record_id": "43cd98fbc493f1d8", "source": "eastmoney_ipo", "source_priority": 3, "kind": "brand_tradename", "name_raw": "优邦科技", "name_clean": "优邦", "secucode": "301639.SZ", "industry": "基础化工", "industry_raw": "基础化工-化学新材料-化学新材料", "apply_date": "2026-12-10", "listing_date": null, "market": "深交所其他", "company_full_name": "东莞优邦材料科技股份有限公司", "trade_name": "优邦", "region": "东莞", "clean_ops": ["strip_org:股份有限公司", "strip_region:东莞", "strip_tail:材料科技"], "short_name_alias": "优邦科技", "domain": "www.ubondtech.com", "f10": true}
+{"record_id": "e21c083777a1fa16", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "创意信息", "name_clean": "创意信息", "secucode": "300366"}
+{"record_id": "0e6c87fbeaf2192b", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "ST科蓝", "name_clean": "科蓝", "secucode": "300663"}
+{"record_id": "ec904b84e4943896", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "优邦科技", "name_clean": "优邦科技", "secucode": "301639"}
+{"record_id": "f045b04f685a2c71", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "小度酒店版", "name_clean": "小度酒店"}
+{"record_id": "098d43fd8063b11e", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "跳跃兔盒ּּּ子ּּּ", "name_clean": "跳跃兔盒"}
+{"record_id": "cd2a3ba50c97b823", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "空浪旅行", "name_clean": "空浪"}
+{"record_id": "5df0c114d74e3bcc", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "梦游社", "name_clean": "梦游社"}
+{"record_id": "12d0a2b8e8e552f5", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "路线图、离线地图-Organic Maps", "name_clean": "路线图"}
+{"record_id": "6b73ada5fd8fc6a3", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "对对-同城视频聊天交友", "name_clean": "对对"}
+{"record_id": "ccc8370e7566c2d1", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "数字绕弯", "name_clean": "数字绕弯"}
+{"record_id": "a4dd69f9920455f1", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "猜图赚-趣味猜图领红包极速版&填字游戏&赚钱软件&猜图我最牛", "name_clean": "猜图赚"}
+{"record_id": "81e48108ddb5703c", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "四海公考", "name_clean": "四海公考"}
+{"record_id": "e6ac4d8180081d3f", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "红笺墨语", "name_clean": "红笺墨语"}
+{"record_id": "9986617a7f87c079", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "连尚读书 - 名家推荐必读小说全文", "name_clean": "连尚"}
+{"record_id": "127950f0c8142089", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "口袋故事-青少年儿童故事课外知识听书漫画大全", "name_clean": "口袋故事"}

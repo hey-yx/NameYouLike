@@ -1,14 +1,7 @@
 {
  "schema": 1,
- "version_seq": 46,
+ "version_seq": 47,
  "runs": [
-  {
-   "run_id": "run_20261026_030000",
-   "version": "2026.10.26-017",
-   "new_records": 0,
-   "corpus_total": 6625,
-   "at": "2026-10-25T19:09:55Z"
-  },
   {
    "run_id": "run_20261027_030001",
    "version": "2026.10.27-018",
@@ -211,30 +204,37 @@
    "new_records": 12,
    "corpus_total": 8112,
    "at": "2026-11-30T20:05:19Z"
+  },
+  {
+   "run_id": "run_20261202_040001",
+   "version": "2026.12.02-047",
+   "new_records": 16,
+   "corpus_total": 8128,
+   "at": "2026-12-01T20:05:15Z"
   }
  ],
  "watermarks": {
   "seed": {
    "last_count": 149,
-   "at": "2026-11-30T20:05:19Z"
+   "at": "2026-12-01T20:05:15Z"
   },
   "eastmoney_ipo": {
-   "last_count": 354,
-   "at": "2026-11-30T20:05:19Z"
+   "last_count": 355,
+   "at": "2026-12-01T20:05:15Z"
   },
   "cninfo_all_a": {
-   "last_count": 6191,
-   "at": "2026-11-30T20:05:19Z"
+   "last_count": 6192,
+   "at": "2026-12-01T20:05:15Z"
   },
   "wiki_zh_brand": {
    "last_count": 295,
    "at": "2026-11-22T20:13:43Z"
   },
   "itunes_apps": {
-   "last_count": 900,
-   "at": "2026-11-30T20:05:19Z"
+   "last_count": 898,
+   "at": "2026-12-01T20:05:15Z"
   }
  },
- "last_run_at": "2026-11-30T20:05:19Z",
- "last_version": "2026.12.01-046"
+ "last_run_at": "2026-12-01T20:05:15Z",
+ "last_version": "2026.12.02-047"
 }
