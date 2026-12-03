@@ -8126,3 +8126,11 @@
 {"record_id": "e6ac4d8180081d3f", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "红笺墨语", "name_clean": "红笺墨语"}
 {"record_id": "9986617a7f87c079", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "连尚读书 - 名家推荐必读小说全文", "name_clean": "连尚"}
 {"record_id": "127950f0c8142089", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "口袋故事-青少年儿童故事课外知识听书漫画大全", "name_clean": "口袋故事"}
+{"record_id": "b3af409b573fa28b", "source": "cninfo_all_a", "source_priority": 1, "kind": "baseline", "name_raw": "沈阳化工", "name_clean": "沈阳化工", "secucode": "000698"}
+{"record_id": "ad09a88592fa323c", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "绝区零", "name_clean": "绝区零"}
+{"record_id": "33c23448955bd407", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "海康云眸", "name_clean": "海康云眸"}
+{"record_id": "cd13bc00cbe46a18", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "幸福输入", "name_clean": "幸福输入"}
+{"record_id": "0b7d50d674b6066a", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "战鼓英雄", "name_clean": "战鼓英雄"}
+{"record_id": "10853fc833fc4a23", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "哈佛题库", "name_clean": "哈佛"}
+{"record_id": "fb5818b8c52f1955", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "主动学-天天练家长端", "name_clean": "主动学"}
+{"record_id": "08ded112730471c1", "source": "itunes_apps", "source_priority": 2, "kind": "product_app", "name_raw": "腕书 - 手表离线阅读器，视频音乐离线播放", "name_clean": "腕书"}
